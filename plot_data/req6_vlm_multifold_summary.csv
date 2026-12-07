@@ -1,0 +1,4 @@
+Scope,N_Meals,N_Parsed,Parse_Rate_Pct,VLM_Carbs_MAE_g,VLM_Carbs_R2,VLM_Carbs_r,CLIP_Carbs_MAE_g,SigLIP_Carbs_MAE_g,Glucose_PredictMean_MAE,Glucose_SmolVLM_MAE,Glucose_SmolVLM_R2,Glucose_DeployableCLIP_MAE,Glucose_DeployableCLIP_R2,Glucose_TrueMacros_MAE
+Fold 1 (qint8),277,201,72.6,69.03,-4.9524,0.0101,22.11,21.58,32.99,34.16,-0.1266,28.0,0.2616,27.1
+Fold 2 (float32),279,278,99.6,38.21,-1.5107,-0.0351,20.72,20.89,30.47,27.85,-0.0407,27.77,0.0555,24.81
+"Pooled Completed Folds (1,2; 2/5 folds)",556,479,86.2,51.14,-3.2903,0.0206,21.3,21.18,31.73,30.99,-0.0701,27.88,0.1892,25.95

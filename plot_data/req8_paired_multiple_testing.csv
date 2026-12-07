@@ -1,0 +1,19 @@
+Comparison,Delta_MAE,CI_95,Prop_A_Better,Raw_Boot_p,Holm_Adj_p,BH_FDR_q,Sig_Holm_0.05,Sig_FDR_0.05
+"Full fusion (CLIP, XGB) vs Text+macros+glucose",1.21,"[0.60, 1.79]",0.0,0.001,0.018,0.0026,Yes,Yes
+Deployable (CLIP) vs Carbs-only,-0.46,"[-1.70, 0.75]",0.754,0.4925,1.0,0.6819,No,No
+Deployable (CLIP) vs Glucose-only,-1.83,"[-2.65, -0.94]",1.0,0.001,0.018,0.0026,Yes,Yes
+Deployable (CLIP) vs Predict mean,-3.58,"[-4.95, -2.21]",1.0,0.001,0.018,0.0026,Yes,Yes
+Text+macros+glucose vs Carbs-only,-2.96,"[-4.36, -1.70]",1.0,0.001,0.018,0.0026,Yes,Yes
+"Image+glucose (CLIP, XGB) vs Glucose-only",-0.87,"[-1.88, 0.07]",0.964,0.0729,0.7293,0.1459,No,No
+"Full fusion (CLIP, XGB) vs Deployable (CLIP)",-1.28,"[-2.32, -0.24]",0.993,0.015,0.1648,0.0337,No,Yes
+Raw tabular+glu vs MiniLM+glu,0.18,"[-0.42, 0.81]",0.28,0.5604,1.0,0.7206,No,No
+Raw+MiniLM+glu vs Raw tabular+glu,-0.22,"[-0.82, 0.36]",0.765,0.4705,1.0,0.6819,No,No
+Raw tabular+glu vs Carbs-only,-2.78,"[-4.06, -1.55]",1.0,0.001,0.018,0.0026,Yes,Yes
+Raw tabular+glu vs Raw tabular (no glu),-2.26,"[-3.63, -0.96]",1.0,0.001,0.018,0.0026,Yes,Yes
+SigLIP+glu vs CLIP+glu,-0.08,"[-0.96, 0.79]",0.558,0.8841,1.0,0.9361,No,No
+Full fusion SigLIP vs CLIP,0.08,"[-0.54, 0.71]",0.401,0.8022,1.0,0.9361,No,No
+Deployable SigLIP vs CLIP,-0.0,"[-0.67, 0.72]",0.505,0.99,1.0,0.99,No,No
+CLIP PCA-16+raw+glu vs Raw tabular+glu,0.47,"[-0.15, 1.05]",0.067,0.1349,1.0,0.2428,No,No
+CLIP 1D-LP+raw+glu vs Raw tabular+glu,0.28,"[-0.13, 0.70]",0.084,0.1688,1.0,0.2763,No,No
+SigLIP PCA-16+raw+glu vs Raw tabular+glu,0.09,"[-0.62, 0.85]",0.427,0.8541,1.0,0.9361,No,No
+CLIP PCA-16+glu vs Glucose-only,-1.79,"[-2.69, -0.88]",1.0,0.001,0.018,0.0026,Yes,Yes

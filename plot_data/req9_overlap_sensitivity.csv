@@ -1,0 +1,5 @@
+Variant,N_Meals,MAE,MAE_Std,R2,CI_Low,CI_High
+Predict mean (N=1602 w/ overlaps),1602,31.95,3.32,-0.0268,29.05,35.4
+Glucose-only (N=1602 w/ overlaps),1602,30.92,3.24,0.02,28.42,33.8
+Carbs-only (N=1602 w/ overlaps),1602,29.18,3.32,0.128,26.47,32.44
+Raw tabular + glucose (N=1602 w/ overlaps),1602,26.69,3.48,0.2728,24.4,29.22

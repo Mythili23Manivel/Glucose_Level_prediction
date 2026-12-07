@@ -1,0 +1,8 @@
+Retained_n,Retained_pct,Overlap_n,Overlap_pct,Category_Group,Category,Chi2_p
+410,29.8,1,0.4,meal_type,breakfast,7.097e-56
+351,25.5,111,47.6,meal_type,dinner,7.097e-56
+413,30.0,11,4.7,meal_type,lunch,7.097e-56
+201,14.6,110,47.2,meal_type,snack,7.097e-56
+469,34.1,132,56.7,health_group,Healthy,2.337e-11
+496,36.1,70,30.0,health_group,Prediabetes,2.337e-11
+410,29.8,31,13.3,health_group,T2D,2.337e-11

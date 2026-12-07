@@ -1,0 +1,125 @@
+================================================================================
+ICICF-2027 PAPER ID 953 — FINAL REVIEWER COMPLIANCE & CONSOLIDATED REPORT
+Generated: 2026-12-07 14:49 IST
+================================================================================
+
+Summary Verdict:
+  - Completed Technical Requirements : 7 of 10 fully completed; 2 partially
+    completed with saved checkpoints / release folder; 1 awaiting external
+    clinician scoring (zero fabricated metrics).
+  - Remaining Compute Window Work Completed (14:06 - 14:47 IST):
+    * Completed Outer Fold 2 of SmolVLM-500M-Instruct in native float32 (279/279
+      meals, 99.6% parsing rate), raising verified multi-fold coverage from
+      1/5 folds (277 meals) to 2/5 complete folds (556 meals, 18 participants)
+      plus 52/267 meals checkpointed in Fold 3 (`req6_vlm_checkpoint.json`).
+    * Assembled self-contained `e:\international\public_release\` directory
+      with all scripts, requirements.txt, updated README.md, fold CSVs,
+      4 figures, and blinded rating sheets.
+    * Consolidated all verified experiment metrics into
+      `e:\international\ICICF2027_Final_Results_Summary.csv`.
+
+--------------------------------------------------------------------------------
+REVIEWER REQUIREMENT COMPLIANCE TABLE (ALL 10 REQUIREMENTS)
+--------------------------------------------------------------------------------
+[Req 1] Longer token budget (>150 tok) to remove 87-100% truncation
+  Status : COMPLETED
+  Details: Reran `run_camera_ready_gen_audit.py` at max_new_tokens=512 (greedy,
+           seed=42, native float32) on 18 balanced stratified meals (3/stratum).
+           Truncation dropped from 87-100% to 0.0% across all 180 outputs;
+           4-section completion reached 94.4-100.0%. Dynamic qint8 corruption
+           archived separately (`generative_audit_v2_qint8_archived.csv`).
+  Output : e:\international\plot_data\generative_audit_v2_summary.csv
+
+[Req 2] Larger instruction-tuned model + template-constrained prompting
+  Status : COMPLETED
+  Details: Added `Qwen/Qwen2.5-1.5B-Instruct` (3x larger than 0.5B) and
+           slot-filling `D_template` (deterministic numbers/alerts/disclaimer +
+           2-slot JSON generation + guardrails). Scaling to 1.5B did NOT solve
+           ungrounded numbers (11.1% fabricated in Cond A/B) or omitted inputs
+           (27.8% ΔG, 0.0% G0 in Cond D); `D_template` achieved 100.0% JSON
+           validity, 100.0% G0/ΔG/alert citation, 100.0% grounding, and 0.0%
+           unsupported hypo/carb-addition errors (5.6% guardrail trigger).
+  Output : e:\international\plot_data\generative_audit_v2_summary.csv
+
+[Req 3] Clinician ratings on blinded 30-output sample
+  Status : REQUIRES EXTERNAL ACTION
+  Details: Exported fresh 30-output blinded sheet (`human_rating_sample_blinded_v2.csv`,
+           10 each from 0.5B D, 1.5B D, 1.5B D_template) with hidden key
+           (`human_rating_key_v2.csv`). No ratings fabricated; awaiting scoring
+           by Dr. Devisurya or a qualified clinician.
+  Output : e:\international\plot_data\human_rating_sample_blinded_v2.csv
+
+[Req 4] Explain Condition B 55% hypoglycemia warnings via pre-meal G0
+  Status : COMPLETED
+  Details: Audited all 60 pilot meals: G0 mean=132.8+/-35.4 mg/dL, median=121.7,
+           min=83.2, max=245.6, with 0/60 having G0 < 70 or < 80 mg/dL (across
+           all 1,375 meals, only 10 had G0 < 70). Mean G0 was identical between
+           warned (132.82) and unwarned (132.78) outputs; 0.5B warned more on
+           Rising trends (15/21, 71.4%) than Falling (13/29, 44.8%) due to
+           semantic confusion equating postprandial rise with hypoglycemia.
+  Output : e:\international\plot_data\req4_cond_b_hypo_audit.csv
+
+[Req 5] Clarify 87-meal repeated entry + add causal personalization baseline
+  Status : COMPLETED
+  Details: Verified all 87 occurrences across 44 participants (43 twice, 1 once)
+           are the CGMacros standardized breakfast (712 kcal, 66g carbs, 22g
+           protein, 42g fat, 0g fiber; rise 11.0-248.6 mg/dL, participant SD
+           53.5 mg/dL). Empirical-Bayes chronological personalization (N=1,150
+           held-out meals >=6) improves Deployable CLIP MAE 30.01 -> 27.06
+           (R2=0.3021) and Raw tabular+glu 27.67 -> 24.96 (R2=0.3917).
+  Output : e:\international\plot_data\req5_personalization_results.csv
+
+[Req 6] PCA / linear probe dimensionality tests + direct VLM nutrient estimation
+  Status : PARTIALLY COMPLETED (PCA/LinearProbe: COMPLETED; VLM: 2/5 FOLDS + FOLD 3 CHECKPOINT)
+  Details:
+    (a) Full 5-fold PCA (k in {8,16,32,64}) and 1-D OOF Ridge probes across
+        44 variants completed: PCA-16 removes the +1.21 mg/dL fusion penalty
+        without outperforming raw nutrition (+0.47/+0.09 mg/dL, Holm p=1.00).
+    (b) SmolVLM-500M-Instruct completed on Fold 1 (qint8, 277 meals: 72.6%
+        parsed, Carbs MAE 69.03g, Glucose MAE 34.16 vs 28.00 CLIP-Ridge) AND
+        Fold 2 (float32, 279 meals: 99.6% parsed, Carbs MAE 38.21g [R2=-1.51],
+        Glucose MAE 27.85 [R2=-0.0407] vs 27.77 Deployable CLIP [R2=+0.0555],
+        TrueMacros 24.81). Pooled Folds 1-2 (556 meals, 18 participants):
+        86.2% parsed, Carbs MAE 51.14g vs 21.30g CLIP / 21.18g SigLIP, Glucose
+        MAE 30.99 (R2=-0.0701) vs 27.88 CLIP (R2=+0.1892). Fold 3 checkpointed
+        at 52/267; Folds 4-5 pending (767 meals left). NOT claimed as full 5-fold CV.
+  Output : e:\international\plot_data\req6_pca_linear_probe_results.csv
+           e:\international\plot_data\req6_vlm_multifold_summary.csv
+           e:\international\plot_data\req6_vlm_checkpoint.json
+
+[Req 7] Tuned spike-alert operating points (Youden J and Spec >= 0.70)
+  Status : COMPLETED
+  Details: Out-of-fold threshold tuning improves Deployable CLIP specificity from
+           0.284 (82.3% flagged at >=40) to 0.640 (Youden J thr 53.1, Prec 0.690)
+           and 0.704 (Spec>=0.70 thr 55.4, Prec 0.718, Sens 0.580; AUROC 0.696).
+  Output : e:\international\plot_data\req7_spike_operating_points.csv
+
+[Req 8] Multiple-testing correction across paired comparisons
+  Status : COMPLETED
+  Details: Computed Holm-Bonferroni step-down and BH-FDR across 18 paired
+           participant-cluster bootstrap comparisons (1,000 resamples). Six
+           comparisons stay Holm-significant (p=0.0180); Deployable CLIP vs
+           Carbs-only (-0.46) and PCA-16+raw vs Raw (+0.47/+0.09) are
+           non-significant (Holm p=1.0000).
+  Output : e:\international\plot_data\req8_paired_multiple_testing.csv
+
+[Req 9] Secondary noise-robust iAUC target + 233-meal overlap-exclusion bias
+  Status : COMPLETED
+  Details: 2-h positive iAUC/120 (r=0.9513 with Delta-G) preserves exact ranking
+           (Raw tab+glu 16.89 mg/dL, R2=0.2372; Deployable CLIP 18.31). Overlap
+           exclusions skewed toward snacks (47.2% vs 14.6%, p=7.097e-56) and
+           Healthy adults (56.7% vs 34.1%, p=2.337e-11); restoring 227 valid
+           overlap meals (N=1,602) confirms unchanged ordering (Raw tab+glu
+           26.69, R2=0.2728).
+  Output : e:\international\plot_data\req9_iauc_results.csv
+           e:\international\plot_data\req9_overlap_sensitivity.csv
+
+[Req 10] Public code/fold release ("not on request") + shortened declarative title
+  Status : PARTIALLY COMPLETED (BUNDLE READY; REQUIRES EXTERNAL GIT PUSH FOR URL)
+  Details: Title shortened to declarative form in manuscript. Complete standalone
+           `e:\international\public_release\` directory prepared with all 10
+           Python scripts, `requirements.txt`, updated `README.md`, 45-participant
+           & 1,375-meal fold assignments, 4 figures, and 23 CSV/JSON artifacts.
+           Requires external repository upload (GitHub/Zenodo) to insert a live URL.
+  Output : e:\international\public_release\
+================================================================================

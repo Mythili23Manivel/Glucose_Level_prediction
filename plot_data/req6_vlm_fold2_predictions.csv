@@ -1,0 +1,1006 @@
+meal_id,participant_id,true_carbs,true_protein,true_fat,true_fiber,true_rise,vlm_carbs,vlm_protein,vlm_fat,vlm_fiber,parse_ok,raw_response
+CGMacros-013_000,CGMacros-013,81.0,88.0,54.5,18.0,82.2,20.0,20.0,0.0,10.0,1,Carbohydrates:20g Protein: 20g Fat: 0g Fiber: 10g
+CGMacros-013_001,CGMacros-013,33.0,48.0,22.0,5.0,25.2,20.0,20.0,20.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 20g
+Fiber: 2g"
+CGMacros-013_002,CGMacros-013,66.0,22.0,10.5,0.0,68.0,20.0,2.0,0.0,1.0,1,"Carbohydrates:20g
+Protein: 2g
+Fat: 0g
+Fiber: 1g"
+CGMacros-013_003,CGMacros-013,92.0,17.0,42.0,10.0,118.8,10.0,8.0,2.0,2.0,1,"Carbohydrates:10 grams
+Protein: 8 grams
+Fat: 2 grams
+Fiber: 2 grams"
+CGMacros-013_004,CGMacros-013,78.0,61.0,24.0,12.0,37.4,20.0,20.0,20.0,2.0,1,Carbohydrates:20 grams. Protein: 20 grams. Fat: 20 grams. Fiber: 2 grams.
+CGMacros-013_005,CGMacros-013,27.0,13.0,6.0,0.0,2.6,,,,,0,Carbohydrates:20g Protein: 2g Fiber: 1g
+CGMacros-013_006,CGMacros-013,66.0,66.0,10.5,0.0,68.2,40.0,20.0,10.0,2.0,1,"Carbohydrates:40g
+Protein: 20g
+Fat: 10g
+Fiber: 2g"
+CGMacros-013_007,CGMacros-013,16.0,66.0,14.0,4.0,2.8,20.0,20.0,0.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 0g
+Fiber: 2g"
+CGMacros-013_008,CGMacros-013,54.0,40.0,50.0,4.0,47.4,20.0,2.0,5.0,2.0,1,"Carbohydrates:20 grams
+Protein: 2 grams
+Fat: 5 grams
+Fiber: 2 grams"
+CGMacros-013_009,CGMacros-013,66.0,22.0,42.0,0.0,11.0,0.02,0.0,0.0,0.0,1,"Carbohydrates:0.02
+Protein: 0.0
+Fat: 0.0
+Fiber: 0.0"
+CGMacros-013_010,CGMacros-013,94.0,12.0,13.0,5.0,64.4,20.0,20.0,10.0,2.0,1,"Carbohydrates:20g 
+Protein: 20g 
+Fat: 10g 
+Fiber: 2g"
+CGMacros-013_011,CGMacros-013,112.0,21.0,14.0,12.0,44.4,22.0,20.0,15.0,2.0,1,"Carbohydrates:22g
+Protein: 20g
+Fat: 15g
+Fiber: 2g"
+CGMacros-013_012,CGMacros-013,73.0,66.0,42.0,7.0,6.2,40.0,20.0,10.0,2.0,1,"Carbohydrates:40g
+Protein: 20g
+Fat: 10g
+Fiber: 2g"
+CGMacros-013_013,CGMacros-013,19.0,32.0,15.0,5.0,6.0,30.0,20.0,0.0,20.0,1,"Carbohydrates:30g
+Protein: 20g
+Fat: 0g
+Fiber: 20g"
+CGMacros-013_014,CGMacros-013,70.0,32.0,16.0,12.0,56.0,25.0,20.0,10.0,5.0,1,"Carbohydrates:25 grams
+Protein: 20 grams
+Fat: 10 grams
+Fiber: 5 grams"
+CGMacros-013_015,CGMacros-013,13.0,3.0,0.0,0.0,-0.6,20.0,2.0,0.0,10.0,1,"Carbohydrates:20g
+Protein: 2g
+Fat: 0g
+Fiber: 10g"
+CGMacros-013_016,CGMacros-013,24.0,22.0,10.5,0.0,52.0,20.0,0.0,0.0,5.0,1,Carbohydrates:20. Protein: 0. Fat: 0. Fiber: 5.
+CGMacros-013_017,CGMacros-013,93.0,84.0,44.0,4.0,61.4,20.0,20.0,10.0,5.0,1,Carbohydrates:20g Protein: 20g Fat: 10g Fiber: 5g
+CGMacros-013_020,CGMacros-013,11.0,1.0,7.0,0.0,19.4,20.0,0.0,0.0,0.0,1,Carbohydrates:20. Protein: 0. Fat: 0. Fiber: 0.
+CGMacros-013_021,CGMacros-013,66.0,22.0,10.5,0.0,52.0,20.0,20.0,20.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 20g
+Fiber: 2g"
+CGMacros-013_022,CGMacros-013,76.0,22.0,18.5,11.0,106.4,20.0,20.0,20.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 20g
+Fiber: 2g"
+CGMacros-013_023,CGMacros-013,94.0,44.0,14.0,24.0,29.0,20.0,20.0,20.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 20g
+Fiber: 2g"
+CGMacros-013_024,CGMacros-013,41.0,13.0,17.0,3.0,-1.6,20.0,20.0,20.0,2.0,1,Carbohydrates:20g  Protein: 20g  Fat: 20g  Fiber: 2g
+CGMacros-013_025,CGMacros-013,66.0,66.0,10.5,0.0,33.6,20.0,20.0,20.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 20g
+Fiber: 2g"
+CGMacros-013_026,CGMacros-013,40.0,76.0,17.0,13.0,34.4,15.0,5.0,2.0,1.0,1,Carbohydrates:15.Protein: 5.Fat: 2.Fiber: 1.
+CGMacros-013_028,CGMacros-013,27.0,5.0,2.0,0.0,38.2,40.0,20.0,10.0,2.0,1,"Carbohydrates:40g
+Protein: 20g
+Fat: 10g
+Fiber: 2g"
+CGMacros-013_029,CGMacros-013,48.0,7.0,5.0,0.0,43.0,20.0,2.0,0.0,1.0,1,"Carbohydrates:20g
+Protein: 2g
+Fat: 0g
+Fiber: 1g"
+CGMacros-013_030,CGMacros-013,66.0,22.0,42.0,0.0,19.0,20.0,20.0,20.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 20g
+Fiber: 2g"
+CGMacros-013_031,CGMacros-013,43.0,20.0,20.0,13.0,53.8,20.0,20.0,20.0,2.0,1,"Carbohydrates:20g 
+Protein: 20g 
+Fat: 20g 
+Fiber: 2g"
+CGMacros-013_032,CGMacros-013,147.0,84.0,50.0,15.0,0.6,20.0,20.0,0.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 0g
+Fiber: 2g"
+CGMacros-013_033,CGMacros-013,41.0,20.0,12.0,3.0,5.8,40.0,0.0,0.0,0.0,1,Carbohydrates:40.Protein: 0.Fat: 0.Fiber: 0.
+CGMacros-013_034,CGMacros-013,24.0,22.0,10.5,0.0,65.0,20.0,10.0,5.0,5.0,1,"Carbohydrates:20
+Protein: 10
+Fat: 5
+Fiber: 5"
+CGMacros-013_035,CGMacros-013,94.0,44.0,20.0,4.0,80.0,20.0,20.0,0.0,10.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 0g
+Fiber: 10g"
+CGMacros-013_036,CGMacros-013,104.0,64.0,33.0,6.0,65.0,20.0,20.0,20.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 20g
+Fiber: 2g"
+CGMacros-013_037,CGMacros-013,73.0,22.0,42.0,7.0,82.6,20.0,2.0,0.0,10.0,1,"Carbohydrates:20g
+Protein: 2g
+Fat: 0g
+Fiber: 10g"
+CGMacros-018_000,CGMacros-018,81.0,88.0,54.5,18.0,12.0,20.0,20.0,20.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 20g
+Fiber: 2g"
+CGMacros-018_001,CGMacros-018,122.0,39.0,64.0,8.0,49.8,20.0,4.0,0.0,2.0,1,"Carbohydrates:20g
+Protein: 4g
+Fat: 0g
+Fiber: 2g"
+CGMacros-018_003,CGMacros-018,92.0,17.0,42.0,10.0,65.4,40.0,10.0,0.0,10.0,1,"Carbohydrates:40g
+Protein: 10g
+Fat: 0g
+Fiber: 10g"
+CGMacros-018_005,CGMacros-018,23.0,9.0,4.0,1.0,48.4,20.0,20.0,10.0,5.0,1,"Carbohydrates:20
+Protein: 20
+Fat: 10
+Fiber: 5"
+CGMacros-018_006,CGMacros-018,66.0,66.0,10.5,0.0,84.0,0.0,0.0,0.0,0.0,1,"Carbohydrates:0
+Protein: 0
+Fat: 0
+Fiber: 0"
+CGMacros-018_007,CGMacros-018,16.0,66.0,14.0,4.0,30.2,10.0,2.0,2.0,2.0,1,"Carbohydrates:10g
+Protein: 2g
+Fat: 2g
+Fiber: 2g"
+CGMacros-018_008,CGMacros-018,16.0,3.0,8.0,3.0,84.6,20.0,20.0,0.0,10.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 0g
+Fiber: 10g"
+CGMacros-018_009,CGMacros-018,83.0,62.0,61.0,5.0,38.0,20.0,20.0,20.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 20g
+Fiber: 2g"
+CGMacros-018_010,CGMacros-018,66.0,22.0,42.0,0.0,87.8,20.0,10.0,0.0,10.0,1,"Carbohydrates:20g
+Protein: 10g
+Fat: 0g
+Fiber: 10g"
+CGMacros-018_011,CGMacros-018,94.0,12.0,13.0,5.0,70.4,20.0,20.0,20.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 20g
+Fiber: 2g"
+CGMacros-018_013,CGMacros-018,59.0,12.0,18.0,3.0,36.2,15.0,20.0,6.0,2.0,1,Carbohydrates:15. Protein: 20. Fat: 6. Fiber: 2.
+CGMacros-018_015,CGMacros-018,57.0,8.0,13.0,0.0,58.6,20.0,10.0,10.0,5.0,1,"Carbohydrates:20
+Protein: 10
+Fat: 10
+Fiber: 5"
+CGMacros-018_016,CGMacros-018,73.0,66.0,42.0,7.0,40.6,20.0,10.0,0.0,2.0,1,"Carbohydrates:20g
+Protein: 10g
+Fat: 0g
+Fiber: 2g"
+CGMacros-018_017,CGMacros-018,19.0,32.0,15.0,5.0,22.2,10.0,20.0,0.0,10.0,1,"Carbohydrates:10g
+Protein: 20g
+Fat: 0g
+Fiber: 10g"
+CGMacros-018_018,CGMacros-018,20.0,97.0,52.0,3.0,90.0,20.0,20.0,20.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 20g
+Fiber: 2g"
+CGMacros-018_019,CGMacros-018,24.0,22.0,10.5,0.0,82.0,0.2,0.1,0.1,0.1,1,Carbohydrates:0.2g Protein: 0.1g Fat: 0.1g Fiber: 0.1g
+CGMacros-018_020,CGMacros-018,93.0,84.0,44.0,4.0,41.0,20.0,20.0,10.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 10g
+Fiber: 2g"
+CGMacros-018_022,CGMacros-018,15.0,6.0,4.0,2.0,41.0,20.0,2.0,0.0,5.0,1,"Carbohydrates:20 grams
+Protein: 2 grams
+Fat: 0 grams
+Fiber: 5 grams"
+CGMacros-018_023,CGMacros-018,96.0,28.0,11.0,4.0,67.6,20.0,10.0,5.0,2.0,1,"Carbohydrates:20g
+Protein: 10g
+Fat: 5g
+Fiber: 2g"
+CGMacros-018_024,CGMacros-018,66.0,22.0,10.5,0.0,37.2,20.0,10.0,10.0,2.0,1,"Carbohydrates:20g
+Protein: 10g
+Fat: 10g
+Fiber: 2g"
+CGMacros-018_025,CGMacros-018,76.0,22.0,18.5,11.0,15.6,20.0,10.0,10.0,2.0,1,"Carbohydrates:20g
+Protein: 10g
+Fat: 10g
+Fiber: 2g"
+CGMacros-018_026,CGMacros-018,66.0,66.0,10.5,0.0,34.6,40.0,20.0,6.0,2.0,1,"Carbohydrates:40g
+Protein: 20g
+Fat: 6g
+Fiber: 2g"
+CGMacros-018_027,CGMacros-018,40.0,76.0,17.0,13.0,12.0,10.0,4.0,0.0,1.0,1,"Carbohydrates:10g
+Protein: 4g
+Fat: 0g
+Fiber: 1g"
+CGMacros-018_028,CGMacros-018,45.0,59.0,19.0,15.0,23.0,20.0,20.0,20.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 20g
+Fiber: 2g"
+CGMacros-018_030,CGMacros-018,59.0,56.0,16.0,1.0,-1.2,20.0,2.0,2.0,2.0,1,"Carbohydrates:20g
+Protein: 2g
+Fat: 2g
+Fiber: 2g"
+CGMacros-018_031,CGMacros-018,66.0,22.0,42.0,0.0,36.0,20.0,20.0,0.0,20.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 0g
+Fiber: 20g"
+CGMacros-018_032,CGMacros-018,43.0,20.0,20.0,13.0,35.4,15.0,20.0,0.0,2.0,1,"Carbohydrates:15g 
+Protein: 20g 
+Fat: 0g 
+Fiber: 2g"
+CGMacros-018_033,CGMacros-018,74.0,18.0,10.0,22.0,-1.6,40.0,20.0,10.0,2.0,1,"Carbohydrates:40g
+Protein: 20g
+Fat: 10g
+Fiber: 2g"
+CGMacros-018_034,CGMacros-018,24.0,22.0,10.5,0.0,48.0,40.0,20.0,10.0,10.0,1,"Carbohydrates:40
+Protein: 20
+Fat: 10
+Fiber: 10"
+CGMacros-018_035,CGMacros-018,94.0,44.0,20.0,4.0,47.4,0.0,0.0,0.0,0.0,1,"Carbohydrates:0.0g
+Protein: 0.0g
+Fat: 0.0g
+Fiber: 0."
+CGMacros-018_037,CGMacros-018,71.0,29.0,26.0,3.0,43.4,20.0,2.0,2.0,2.0,1,"Carbohydrates:20g
+Protein: 2g
+Fat: 2g
+Fiber: 2g"
+CGMacros-018_038,CGMacros-018,73.0,22.0,42.0,7.0,52.6,20.0,10.0,10.0,5.0,1,"Carbohydrates:20
+Protein: 10
+Fat: 10
+Fiber: 5"
+CGMacros-026_000,CGMacros-026,81.0,88.0,54.5,18.0,35.6,25.0,20.0,15.0,2.0,1,"Carbohydrates:25g
+Protein: 20g
+Fat: 15g
+Fiber: 2g"
+CGMacros-026_001,CGMacros-026,73.0,15.0,9.0,6.0,56.2,20.0,20.0,0.0,20.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 0g
+Fiber: 20g"
+CGMacros-026_002,CGMacros-026,14.0,4.0,4.0,0.0,51.0,20.0,20.0,20.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 20g
+Fiber: 2g"
+CGMacros-026_003,CGMacros-026,66.0,22.0,10.5,0.0,97.0,20.0,10.0,5.0,10.0,1,"Carbohydrates:20
+Protein: 10
+Fat: 5
+Fiber: 10"
+CGMacros-026_004,CGMacros-026,92.0,17.0,42.0,10.0,66.2,40.0,20.0,0.0,10.0,1,"Carbohydrates:40g
+Protein: 20g
+Fat: 0g
+Fiber: 10g"
+CGMacros-026_007,CGMacros-026,47.0,10.0,3.0,0.0,-1.0,0.2,0.2,0.2,0.2,1,Carbohydrates:0.2g Protein: 0.2g Fat: 0.2g Fiber: 0.2g
+CGMacros-026_008,CGMacros-026,16.0,66.0,14.0,4.0,9.0,40.0,10.0,10.0,20.0,1,"Carbohydrates:40
+Protein: 10
+Fat: 10
+Fiber: 20"
+CGMacros-026_009,CGMacros-026,16.0,36.0,16.0,0.0,86.8,20.0,4.0,0.0,1.0,1,"Carbohydrates:20g
+Protein: 4g
+Fat: 0g
+Fiber: 1g"
+CGMacros-026_010,CGMacros-026,73.0,11.0,1.0,6.0,51.6,40.0,10.0,0.0,0.0,1,Carbohydrates:40.Protein: 10.Fat: 0.Fiber: 0.
+CGMacros-026_011,CGMacros-026,66.0,22.0,42.0,0.0,65.4,20.0,10.0,10.0,5.0,1,"Carbohydrates:20
+Protein: 10
+Fat: 10
+Fiber: 5"
+CGMacros-026_012,CGMacros-026,94.0,12.0,13.0,5.0,130.0,20.0,20.0,10.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 10g
+Fiber: 2g"
+CGMacros-026_013,CGMacros-026,28.0,21.0,9.0,17.0,26.0,15.0,6.0,2.0,2.0,1,"Carbohydrates:15
+Protein: 6
+Fat: 2
+Fiber: 2"
+CGMacros-026_015,CGMacros-026,73.0,11.0,1.0,6.0,44.2,40.0,2.0,0.0,10.0,1,"Carbohydrates:40g 
+Protein: 2g 
+Fat: 0g 
+Fiber: 10g"
+CGMacros-026_016,CGMacros-026,73.0,66.0,42.0,7.0,51.6,20.0,8.0,0.0,0.0,1,Carbohydrates:20. Protein: 8. Fat: 0. Fiber: 0.
+CGMacros-026_017,CGMacros-026,19.0,32.0,15.0,5.0,-0.8,10.0,10.0,10.0,10.0,1,"Carbohydrates:10
+Protein: 10
+Fat: 10
+Fiber: 10"
+CGMacros-026_018,CGMacros-026,118.0,46.0,31.0,15.0,117.6,20.0,20.0,0.0,10.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 0g
+Fiber: 10g"
+CGMacros-026_019,CGMacros-026,24.0,22.0,10.5,0.0,39.33,40.0,0.0,0.0,0.0,1,"Carbohydrates:40
+Protein: 0
+Fat: 0
+Fiber: 0"
+CGMacros-026_021,CGMacros-026,50.0,13.0,15.0,3.0,49.8,40.0,7.0,0.0,1.0,1,Carbohydrates:40.Protein: 7g.Fat: 0g.Fiber: 1g.
+CGMacros-026_022,CGMacros-026,66.0,22.0,10.5,0.0,67.07,40.0,0.0,0.0,10.0,1,"Carbohydrates:40
+Protein: 0
+Fat: 0
+Fiber: 10"
+CGMacros-026_023,CGMacros-026,35.0,1.0,0.0,23.0,85.0,20.0,0.0,0.0,0.0,1,"Carbohydrates:20g
+Protein: 0g
+Fat: 0g
+Fiber: 0g"
+CGMacros-026_024,CGMacros-026,148.0,42.0,48.0,8.0,47.6,20.0,0.0,0.0,0.0,1,"Carbohydrates:20
+Protein: 0
+Fat: 0
+Fiber: 0"
+CGMacros-026_025,CGMacros-026,66.0,66.0,10.5,0.0,82.8,20.0,10.0,5.0,10.0,1,"Carbohydrates:20
+Protein: 10
+Fat: 5
+Fiber: 10"
+CGMacros-026_026,CGMacros-026,40.0,76.0,17.0,13.0,19.0,10.0,20.0,10.0,5.0,1,"Carbohydrates:10
+Protein: 20
+Fat: 10
+Fiber: 5"
+CGMacros-026_027,CGMacros-026,137.0,53.0,20.0,6.0,88.6,22.0,3.0,1.0,2.0,1,"Carbohydrates:22g
+Protein: 3g
+Fat: 1g
+Fiber: 2g"
+CGMacros-026_028,CGMacros-026,66.0,22.0,42.0,0.0,130.0,40.0,20.0,10.0,2.0,1,"Carbohydrates:40g
+Protein: 20g
+Fat: 10g
+Fiber: 2g"
+CGMacros-026_029,CGMacros-026,43.0,20.0,20.0,13.0,26.6,40.0,20.0,10.0,2.0,1,"Carbohydrates:40g
+Protein: 20g
+Fat: 10g
+Fiber: 2g"
+CGMacros-026_030,CGMacros-026,24.0,22.0,10.5,0.0,30.4,20.0,20.0,0.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 0g
+Fiber: 2g"
+CGMacros-026_031,CGMacros-026,94.0,44.0,20.0,4.0,89.0,22.0,6.0,14.0,2.0,1,"Carbohydrates:22g 
+Protein: 6g 
+Fat: 14g 
+Fiber: 2g"
+CGMacros-026_032,CGMacros-026,73.0,22.0,42.0,7.0,79.8,40.0,20.0,0.0,20.0,1,"Carbohydrates:40g
+Protein: 20g
+Fat: 0g
+Fiber: 20g"
+CGMacros-031_000,CGMacros-031,66.0,22.0,10.5,0.0,64.8,20.0,0.0,0.0,2.0,1,"Carbohydrates:20g
+Protein: 0g
+Fat: 0g
+Fiber: 2g"
+CGMacros-031_001,CGMacros-031,92.0,17.0,42.0,10.0,57.8,20.0,10.0,5.0,2.0,1,"Carbohydrates:20 grams
+Protein: 10 grams
+Fat: 5 grams
+Fiber: 2 grams"
+CGMacros-031_002,CGMacros-031,66.0,66.0,10.5,0.0,18.4,20.0,2.0,0.0,2.0,1,"Carbohydrates:20g
+Protein: 2g
+Fat: 0g
+Fiber: 2g"
+CGMacros-031_003,CGMacros-031,16.0,66.0,14.0,4.0,14.8,20.0,20.0,0.0,10.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 0g
+Fiber: 10g"
+CGMacros-031_006,CGMacros-031,17.0,4.0,29.0,13.0,17.4,12.0,2.0,2.0,2.0,1,"Carbohydrates:12g
+Protein: 2g
+Fat: 2g
+Fiber: 2g"
+CGMacros-031_007,CGMacros-031,66.0,22.0,42.0,0.0,56.0,20.0,2.0,0.0,10.0,1,"Carbohydrates:20g
+Protein: 2g
+Fat: 0g
+Fiber: 10g"
+CGMacros-031_008,CGMacros-031,94.0,12.0,13.0,5.0,125.0,20.0,2.0,0.0,2.0,1,"Carbohydrates:20 grams
+Protein: 2 grams
+Fat: 0 grams
+Fiber: 2 grams"
+CGMacros-031_015,CGMacros-031,0.0,0.0,0.0,0.0,1.2,20.0,2.0,2.0,2.0,1,"Carbohydrates:20g
+Protein: 2g
+Fat: 2g
+Fiber: 2g"
+CGMacros-031_016,CGMacros-031,73.0,66.0,42.0,7.0,21.6,20.0,10.0,5.0,10.0,1,"Carbohydrates:20
+Protein: 10
+Fat: 5
+Fiber: 10"
+CGMacros-031_017,CGMacros-031,19.0,32.0,15.0,5.0,19.0,40.0,20.0,0.0,20.0,1,"Carbohydrates:40g
+Protein: 20g
+Fat: 0g
+Fiber: 20g"
+CGMacros-031_018,CGMacros-031,29.0,4.0,16.0,1.0,4.0,10.0,2.0,5.0,2.0,1,Carbohydrates:10g Protein: 2g Fat: 5g Fiber: 2g
+CGMacros-031_019,CGMacros-031,24.0,22.0,10.5,0.0,32.0,20.0,10.0,5.0,10.0,1,"Carbohydrates:20
+Protein: 10
+Fat: 5
+Fiber: 10"
+CGMacros-031_020,CGMacros-031,93.0,84.0,44.0,4.0,26.6,20.0,20.0,20.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 20g
+Fiber: 2g"
+CGMacros-031_022,CGMacros-031,0.0,0.0,0.0,0.0,17.0,20.0,2.0,0.0,10.0,1,"Carbohydrates:20g
+Protein: 2g
+Fat: 0g
+Fiber: 10g"
+CGMacros-031_025,CGMacros-031,0.0,0.0,0.0,0.0,46.8,20.0,2.0,2.0,2.0,1,"Carbohydrates:20g
+Protein: 2g
+Fat: 2g
+Fiber: 2g"
+CGMacros-031_026,CGMacros-031,66.0,22.0,10.5,0.0,78.8,20.0,20.0,20.0,20.0,1,"Carbohydrates:20
+Protein: 20
+Fat: 20
+Fiber: 20"
+CGMacros-031_027,CGMacros-031,76.0,22.0,18.5,11.0,37.6,20.0,20.0,10.0,1.0,1,Carbohydrates:20g  Protein: 20g  Fat: 10g  Fiber: 1g
+CGMacros-031_030,CGMacros-031,9.0,1.0,0.0,5.0,26.2,20.0,1.0,0.0,10.0,1,"Carbohydrates:20g
+Protein: 1g
+Fat: 0g
+Fiber: 10g"
+CGMacros-031_031,CGMacros-031,66.0,66.0,10.5,0.0,37.0,20.0,2.0,0.0,1.0,1,"Carbohydrates:20g
+Protein: 2g
+Fat: 0g
+Fiber: 1g"
+CGMacros-031_032,CGMacros-031,40.0,76.0,17.0,13.0,13.6,15.0,10.0,5.0,5.0,1,Carbohydrates:15. Protein: 10. Fat: 5. Fiber: 5.
+CGMacros-031_034,CGMacros-031,11.0,0.0,0.0,1.0,17.6,10.0,10.0,10.0,10.0,1,"Carbohydrates:10
+Protein: 10
+Fat: 10
+Fiber: 10"
+CGMacros-031_035,CGMacros-031,66.0,22.0,42.0,0.0,33.2,4.0,0.0,0.0,0.0,1,Carbohydrates:4. Protein: 0. Fat: 0. Fiber: 0.
+CGMacros-031_036,CGMacros-031,43.0,20.0,20.0,13.0,37.4,20.0,10.0,0.0,1.0,1,"Carbohydrates:20g
+Protein: 10g
+Fat: 0g
+Fiber: 1g"
+CGMacros-031_038,CGMacros-031,0.0,0.0,0.0,0.0,76.2,20.0,2.0,0.0,10.0,1,"Carbohydrates:20g
+Protein: 2g
+Fat: 0g
+Fiber: 10g"
+CGMacros-031_039,CGMacros-031,24.0,22.0,10.5,0.0,23.0,20.0,2.0,0.0,2.0,1,"Carbohydrates:20g
+Protein: 2g
+Fat: 0g
+Fiber: 2g"
+CGMacros-031_040,CGMacros-031,94.0,44.0,20.0,4.0,70.2,20.0,20.0,20.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 20g
+Fiber: 2g"
+CGMacros-031_041,CGMacros-031,7.0,6.0,5.0,0.0,-1.4,20.0,10.0,0.0,5.0,1,"Carbohydrates:20g
+Protein: 10g
+Fat: 0g
+Fiber: 5g"
+CGMacros-031_044,CGMacros-031,65.0,19.0,0.0,4.0,0.2,20.0,20.0,0.0,10.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 0g
+Fiber: 10g"
+CGMacros-031_045,CGMacros-031,73.0,22.0,42.0,7.0,23.6,20.0,20.0,0.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 0g
+Fiber: 2g"
+CGMacros-034_001,CGMacros-034,81.0,88.0,54.5,18.0,50.6,20.0,20.0,20.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 20g
+Fiber: 2g"
+CGMacros-034_003,CGMacros-034,102.0,61.0,46.0,16.0,26.2,20.0,20.0,0.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 0g
+Fiber: 2g"
+CGMacros-034_004,CGMacros-034,66.0,22.0,10.5,0.0,65.2,10.0,10.0,10.0,10.0,1,"Carbohydrates:10
+Protein: 10
+Fat: 10
+Fiber: 10"
+CGMacros-034_007,CGMacros-034,92.0,17.0,42.0,10.0,30.0,40.0,20.0,0.0,5.0,1,"Carbohydrates:40g
+Protein: 20g
+Fat: 0g
+Fiber: 5g"
+CGMacros-034_008,CGMacros-034,5.0,25.0,2.0,1.0,-0.4,20.0,0.0,0.0,10.0,1,"Carbohydrates:20
+Protein: 0
+Fat: 0
+Fiber: 10."
+CGMacros-034_009,CGMacros-034,97.0,32.0,43.0,7.0,54.4,20.0,20.0,20.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 20g
+Fiber: 2g"
+CGMacros-034_010,CGMacros-034,66.0,66.0,10.5,0.0,12.6,20.0,2.0,0.0,1.0,1,"Carbohydrates:20g
+Protein: 2g
+Fat: 0g
+Fiber: 1g"
+CGMacros-034_011,CGMacros-034,11.0,16.0,15.0,2.0,5.2,10.0,6.0,6.0,2.0,1,"Carbohydrates:10g
+Protein: 6g
+Fat: 6g
+Fiber: 2g"
+CGMacros-034_012,CGMacros-034,16.0,66.0,14.0,4.0,7.0,40.0,20.0,0.0,20.0,1,"Carbohydrates:40g
+Protein: 20g
+Fat: 0g
+Fiber: 20g"
+CGMacros-034_015,CGMacros-034,86.0,52.0,13.0,13.0,33.8,20.0,20.0,0.0,10.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 0g
+Fiber: 10g"
+CGMacros-034_016,CGMacros-034,66.0,22.0,42.0,0.0,33.8,20.0,10.0,0.0,5.0,1,"Carbohydrates:20g
+Protein: 10g
+Fat: 0g
+Fiber: 5g"
+CGMacros-034_017,CGMacros-034,94.0,12.0,13.0,5.0,58.4,20.0,20.0,10.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 10g
+Fiber: 2g"
+CGMacros-034_019,CGMacros-034,54.0,62.0,22.0,6.0,0.0,20.0,20.0,20.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 20g
+Fiber: 2g"
+CGMacros-034_021,CGMacros-034,28.0,4.0,13.0,0.0,22.0,20.0,20.0,0.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 0g
+Fiber: 2g"
+CGMacros-034_022,CGMacros-034,73.0,66.0,42.0,7.0,13.0,20.0,0.0,0.0,0.0,1,"Carbohydrates:20g
+Protein: 0g
+Fat: 0g
+Fiber: 0g"
+CGMacros-034_023,CGMacros-034,19.0,32.0,15.0,5.0,21.6,40.0,20.0,20.0,20.0,1,"Carbohydrates:40g
+Protein: 20g
+Fat: 20g
+Fiber: 20g"
+CGMacros-034_025,CGMacros-034,16.0,19.0,5.0,4.0,24.2,32.0,10.0,10.0,2.0,1,"Carbohydrates:32
+Protein: 10
+Fat: 10
+Fiber: 2"
+CGMacros-034_026,CGMacros-034,38.0,4.0,13.0,0.0,41.8,20.0,20.0,20.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 20g
+Fiber: 2g"
+CGMacros-034_027,CGMacros-034,24.0,22.0,10.5,0.0,27.0,20.0,20.0,0.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 0g
+Fiber: 2g"
+CGMacros-034_028,CGMacros-034,93.0,84.0,44.0,4.0,34.4,20.0,20.0,20.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 20g
+Fiber: 2g"
+CGMacros-034_029,CGMacros-034,96.0,39.0,13.0,4.0,7.0,10.0,5.0,5.0,2.0,1,"Carbohydrates:10 grams
+Protein: 5 grams
+Fat: 5 grams
+Fiber: 2 grams"
+CGMacros-034_030,CGMacros-034,14.0,5.0,3.0,4.0,23.0,40.0,20.0,10.0,20.0,1,"Carbohydrates:40g
+Protein: 20g
+Fat: 10g
+Fiber: 20g"
+CGMacros-034_031,CGMacros-034,66.0,22.0,10.5,0.0,18.0,20.0,20.0,0.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 0g
+Fiber: 2g"
+CGMacros-034_032,CGMacros-034,19.0,17.0,20.0,5.0,4.0,12.0,20.0,20.0,2.0,1,"Carbohydrates:12g
+Protein: 20g
+Fat: 20g
+Fiber: 2g"
+CGMacros-034_034,CGMacros-034,76.0,22.0,18.5,11.0,5.2,20.0,20.0,0.0,10.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 0g
+Fiber: 10g"
+CGMacros-034_036,CGMacros-034,59.0,56.0,17.0,9.0,39.4,20.0,20.0,20.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 20g
+Fiber: 2g"
+CGMacros-034_037,CGMacros-034,66.0,66.0,10.5,0.0,24.4,20.0,20.0,20.0,10.0,1,"Carbohydrates:20
+Protein: 20
+Fat: 20
+Fiber: 10"
+CGMacros-034_038,CGMacros-034,40.0,76.0,17.0,13.0,38.0,20.0,10.0,5.0,2.0,1,"Carbohydrates:20g
+Protein: 10g
+Fat: 5g
+Fiber: 2g"
+CGMacros-034_039,CGMacros-034,24.0,71.0,22.0,5.0,29.8,10.0,10.0,0.0,2.0,1,"Carbohydrates:10g
+Protein: 10g
+Fat: 0g
+Fiber: 2g"
+CGMacros-034_040,CGMacros-034,66.0,22.0,42.0,0.0,19.2,20.0,10.0,0.0,5.0,1,"Carbohydrates:20g
+Protein: 10g
+Fat: 0g
+Fiber: 5g"
+CGMacros-034_041,CGMacros-034,43.0,20.0,20.0,13.0,13.6,10.0,10.0,0.0,2.0,1,"Carbohydrates:10g
+Protein: 10g
+Fat: 0g
+Fiber: 2g"
+CGMacros-034_044,CGMacros-034,54.0,17.0,14.0,8.0,-0.8,20.0,20.0,0.0,10.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 0g
+Fiber: 10g"
+CGMacros-034_045,CGMacros-034,24.0,22.0,10.5,0.0,11.2,20.0,20.0,0.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 0g
+Fiber: 2g"
+CGMacros-034_047,CGMacros-034,94.0,44.0,20.0,4.0,16.6,20.0,2.0,0.0,10.0,1,"Carbohydrates:20g
+Protein: 2g
+Fat: 0g
+Fiber: 10g"
+CGMacros-034_048,CGMacros-034,32.0,11.0,12.0,1.0,38.0,20.0,20.0,0.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 0g
+Fiber: 2g"
+CGMacros-043_000,CGMacros-043,81.0,88.0,54.5,18.0,38.0,22.0,20.0,10.0,2.0,1,Carbohydrates:22. Protein: 20. Fat: 10. Fiber: 2.
+CGMacros-043_001,CGMacros-043,17.0,22.0,18.0,0.0,60.0,21.0,2.0,0.0,10.0,1,"Carbohydrates:21g
+Protein: 2g
+Fat: 0g
+Fiber: 10g"
+CGMacros-043_003,CGMacros-043,27.0,2.0,7.0,1.0,46.6,0.1,0.1,0.1,0.1,1,Carbohydrates:0.1g Protein: 0.1g Fat: 0.1g Fiber: 0.1g
+CGMacros-043_004,CGMacros-043,66.0,22.0,10.5,0.0,80.6,20.0,20.0,0.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 0g
+Fiber: 2g"
+CGMacros-043_005,CGMacros-043,92.0,17.0,42.0,10.0,34.6,10.0,8.0,2.0,2.0,1,"Carbohydrates:10g
+Protein: 8g
+Fat: 2g
+Fiber: 2g"
+CGMacros-043_008,CGMacros-043,24.0,1.0,0.0,0.0,20.0,4.0,4.0,4.0,4.0,1,Carbohydrates:4. Protein: 4. Fat: 4. Fiber: 4.
+CGMacros-043_010,CGMacros-043,15.0,1.0,0.0,3.0,25.8,0.1,0.1,0.1,0.1,1,Carbohydrates:0.1g Protein: 0.1g Fat: 0.1g Fiber: 0.1g
+CGMacros-043_011,CGMacros-043,66.0,66.0,10.5,0.0,43.4,20.0,20.0,0.0,20.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 0g
+Fiber: 20g"
+CGMacros-043_012,CGMacros-043,16.0,66.0,14.0,4.0,8.0,40.0,10.0,0.0,20.0,1,"Carbohydrates:40g 
+Protein: 10g 
+Fat: 0g 
+Fiber: 20g"
+CGMacros-043_014,CGMacros-043,60.0,20.0,2.0,3.0,38.2,20.0,2.0,2.0,2.0,1,"Carbohydrates:20g
+Protein: 2g
+Fat: 2g
+Fiber: 2g"
+CGMacros-043_015,CGMacros-043,70.0,4.0,8.0,3.0,96.0,20.0,8.0,0.0,1.0,1,"Carbohydrates:20g
+Protein: 8g
+Fat: 0g
+Fiber: 1g"
+CGMacros-043_016,CGMacros-043,66.0,22.0,42.0,0.0,71.0,20.0,20.0,0.0,10.0,1,"Carbohydrates:20
+Protein: 20
+Fat: 0
+Fiber: 10"
+CGMacros-043_017,CGMacros-043,94.0,12.0,13.0,5.0,105.8,20.0,2.0,0.0,1.0,1,"Carbohydrates:20g
+Protein: 2g
+Fat: 0g
+Fiber: 1g"
+CGMacros-043_018,CGMacros-043,39.0,4.0,14.0,2.0,42.8,20.0,2.0,5.0,2.0,1,Carbohydrates:20g Protein: 2g Fat: 5g Fiber: 2g
+CGMacros-043_020,CGMacros-043,35.0,7.0,6.0,0.0,59.0,20.0,2.0,0.0,0.0,1,"Carbohydrates:20
+Protein: 2g
+Fat: 0g
+Fiber: 0g"
+CGMacros-043_021,CGMacros-043,11.0,0.0,4.0,0.0,21.0,20.0,5.0,2.0,2.0,1,"Carbohydrates:20g
+Protein: 5g
+Fat: 2g
+Fiber: 2g"
+CGMacros-043_022,CGMacros-043,73.0,66.0,42.0,7.0,35.0,40.0,20.0,0.0,0.0,1,Carbohydrates:40.Protein: 20.Fat: 0.Fiber: 0.
+CGMacros-043_023,CGMacros-043,19.0,32.0,15.0,5.0,-0.6,40.0,20.0,0.0,20.0,1,"Carbohydrates:40g
+Protein: 20g
+Fat: 0g
+Fiber: 20g"
+CGMacros-043_024,CGMacros-043,60.0,48.0,26.0,4.0,48.4,18.0,6.0,2.0,2.0,1,"Carbohydrates:18
+Protein: 6
+Fat: 2
+Fiber: 2"
+CGMacros-043_025,CGMacros-043,70.0,3.0,14.0,0.0,32.0,40.0,2.0,2.0,2.0,1,"Carbohydrates:40g
+Protein: 2g
+Fat: 2g
+Fiber: 2g"
+CGMacros-043_028,CGMacros-043,31.0,5.0,1.0,1.0,27.6,20.0,2.0,2.0,2.0,1,"Carbohydrates:20g
+Protein: 2g
+Fat: 2g
+Fiber: 2g"
+CGMacros-043_029,CGMacros-043,24.0,22.0,10.5,0.0,38.2,20.0,20.0,0.0,0.0,1,Carbohydrates:20.Protein: 20.Fat: 0.Fiber: 0.
+CGMacros-043_030,CGMacros-043,93.0,84.0,44.0,4.0,27.2,20.0,20.0,20.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 20g
+Fiber: 2g"
+CGMacros-043_031,CGMacros-043,46.0,20.0,30.0,5.0,31.2,20.0,2.0,0.0,10.0,1,"Carbohydrates:20g
+Protein: 2g
+Fat: 0g
+Fiber: 10g"
+CGMacros-043_034,CGMacros-043,31.0,5.0,1.0,1.0,23.0,20.0,2.0,0.0,1.0,1,"Carbohydrates:20g
+Protein: 2g
+Fat: 0g
+Fiber: 1g"
+CGMacros-043_035,CGMacros-043,66.0,22.0,10.5,0.0,48.6,20.0,20.0,20.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 20g
+Fiber: 2g"
+CGMacros-043_036,CGMacros-043,76.0,22.0,18.5,11.0,63.0,20.0,20.0,20.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 20g
+Fiber: 2g"
+CGMacros-043_038,CGMacros-043,25.0,2.0,7.0,1.0,58.8,20.0,2.0,2.0,2.0,1,"Carbohydrates:20g
+Protein: 2g
+Fat: 2g
+Fiber: 2g"
+CGMacros-043_040,CGMacros-043,16.0,3.0,1.0,1.0,95.0,20.0,2.0,0.0,1.0,1,"Carbohydrates:20g
+Protein: 2g
+Fat: 0g
+Fiber: 1g"
+CGMacros-043_041,CGMacros-043,66.0,66.0,10.5,0.0,8.0,20.0,20.0,0.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 0g
+Fiber: 2g"
+CGMacros-043_042,CGMacros-043,40.0,76.0,17.0,13.0,31.8,40.0,8.0,0.0,10.0,1,"Carbohydrates:40g
+Protein: 8g
+Fat: 0g
+Fiber: 10g"
+CGMacros-043_045,CGMacros-043,16.0,2.0,7.0,1.0,13.8,40.0,20.0,10.0,10.0,1,"Carbohydrates:40
+Protein: 20
+Fat: 10
+Fiber: 10"
+CGMacros-043_049,CGMacros-043,32.0,5.0,9.0,1.0,26.2,20.0,2.0,0.0,1.0,1,"Carbohydrates:20g
+Protein: 2g
+Fat: 0g
+Fiber: 1g"
+CGMacros-043_050,CGMacros-043,66.0,22.0,42.0,0.0,15.6,40.0,20.0,0.0,20.0,1,"Carbohydrates:40g 
+Protein: 20g 
+Fat: 0g 
+Fiber: 20g"
+CGMacros-043_051,CGMacros-043,27.0,24.0,26.0,3.0,59.0,10.0,10.0,2.0,2.0,1,"Carbohydrates:10g
+Protein: 10g
+Fat: 2g
+Fiber: 2g"
+CGMacros-043_053,CGMacros-043,28.0,1.0,6.0,0.0,34.6,20.0,0.0,0.0,0.0,1,"Carbohydrates:20g
+Protein: 0g
+Fat: 0g
+Fiber: 0g"
+CGMacros-043_054,CGMacros-043,24.0,22.0,10.5,0.0,31.0,20.0,0.0,0.0,5.0,1,Carbohydrates:20. Protein: 0. Fat: 0. Fiber: 5.
+CGMacros-043_055,CGMacros-043,94.0,44.0,20.0,4.0,54.2,20.0,20.0,20.0,20.0,1,"Carbohydrates:20
+Protein: 20
+Fat: 20
+Fiber: 20"
+CGMacros-043_057,CGMacros-043,34.0,2.0,9.0,1.0,18.4,20.0,2.0,2.0,2.0,1,"Carbohydrates:20g
+Protein: 2g
+Fat: 2g
+Fiber: 2g"
+CGMacros-043_060,CGMacros-043,18.0,4.0,10.0,2.0,9.8,20.0,10.0,10.0,5.0,1,"Carbohydrates:20
+Protein: 10
+Fat: 10
+Fiber: 5"
+CGMacros-044_000,CGMacros-044,81.0,88.0,54.5,18.0,40.8,20.0,20.0,0.0,2.0,1,"Carbohydrates:20g 
+Protein: 20g 
+Fat: 0g 
+Fiber: 2g"
+CGMacros-044_001,CGMacros-044,65.0,19.0,4.0,2.0,42.0,150.0,20.0,20.0,20.0,1,"Carbohydrates:150g
+Protein: 20g
+Fat: 20g
+Fiber: 20g"
+CGMacros-044_002,CGMacros-044,66.0,22.0,10.5,0.0,76.0,0.1,0.1,0.1,0.1,1,"Carbohydrates:0.1
+Protein: 0.1
+Fat: 0.1
+Fiber: 0.1"
+CGMacros-044_003,CGMacros-044,92.0,17.0,42.0,10.0,10.2,20.0,20.0,0.0,1.0,1,Carbohydrates:20g Protein: 20g Fat: 0g Fiber: 1g
+CGMacros-044_005,CGMacros-044,66.0,19.0,11.0,2.0,75.0,20.0,20.0,20.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 20g
+Fiber: 2g"
+CGMacros-044_006,CGMacros-044,66.0,66.0,10.5,0.0,68.2,20.0,10.0,5.0,10.0,1,"Carbohydrates:20
+Protein: 10
+Fat: 5
+Fiber: 10"
+CGMacros-044_007,CGMacros-044,16.0,66.0,14.0,4.0,7.0,15.0,20.0,10.0,5.0,1,"Carbohydrates:15
+Protein: 20
+Fat: 10
+Fiber: 5"
+CGMacros-044_010,CGMacros-044,33.0,11.0,7.0,1.0,32.0,40.0,20.0,0.0,20.0,1,"Carbohydrates:40g
+Protein: 20g
+Fat: 0g
+Fiber: 20g"
+CGMacros-044_011,CGMacros-044,66.0,22.0,42.0,0.0,75.2,20.0,10.0,0.0,5.0,1,"Carbohydrates:20g
+Protein: 10g
+Fat: 0g
+Fiber: 5g"
+CGMacros-044_012,CGMacros-044,94.0,12.0,13.0,5.0,77.0,20.0,20.0,10.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 10g
+Fiber: 2g"
+CGMacros-044_014,CGMacros-044,15.0,14.0,36.0,0.0,46.8,40.0,20.0,10.0,2.0,1,"Carbohydrates:40g
+Protein: 20g
+Fat: 10g
+Fiber: 2g"
+CGMacros-044_015,CGMacros-044,12.0,2.0,4.0,1.0,48.8,20.0,10.0,10.0,5.0,1,"Carbohydrates:20
+Protein: 10
+Fat: 10
+Fiber: 5"
+CGMacros-044_016,CGMacros-044,73.0,66.0,42.0,7.0,47.6,20.0,20.0,0.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 0g
+Fiber: 2g"
+CGMacros-044_018,CGMacros-044,2.0,0.0,0.0,0.0,6.0,20.0,10.0,0.0,2.0,1,"Carbohydrates:20g
+Protein: 10g
+Fat: 0g
+Fiber: 2g"
+CGMacros-044_019,CGMacros-044,59.0,6.0,0.0,5.0,121.0,210.0,20.0,20.0,20.0,1,"Carbohydrates:210
+Protein: 20g
+Fat: 20g
+Fiber: 20g"
+CGMacros-044_020,CGMacros-044,20.0,5.0,14.0,2.0,-0.2,20.0,2.0,10.0,2.0,1,"Carbohydrates:20g
+Protein: 2g
+Fat: 10g
+Fiber: 2g"
+CGMacros-044_021,CGMacros-044,24.0,22.0,10.5,0.0,73.0,40.0,10.0,0.0,20.0,1,"Carbohydrates:40g
+Protein: 10g
+Fat: 0g
+Fiber: 20g"
+CGMacros-044_022,CGMacros-044,93.0,84.0,44.0,4.0,65.0,20.0,10.0,10.0,2.0,1,"Carbohydrates:20g
+Protein: 10g
+Fat: 10g
+Fiber: 2g"
+CGMacros-044_023,CGMacros-044,13.0,1.0,3.0,0.0,61.4,20.0,2.0,0.0,10.0,1,"Carbohydrates:20g
+Protein: 2g
+Fat: 0g
+Fiber: 10g"
+CGMacros-044_024,CGMacros-044,66.0,22.0,10.5,0.0,118.0,20.0,10.0,5.0,10.0,1,"Carbohydrates:20
+Protein: 10
+Fat: 5
+Fiber: 10"
+CGMacros-044_025,CGMacros-044,76.0,22.0,18.5,11.0,62.0,20.0,20.0,10.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 10g
+Fiber: 2g"
+CGMacros-044_026,CGMacros-044,73.0,22.0,20.0,12.0,78.2,40.0,20.0,0.0,20.0,1,"Carbohydrates:40
+Protein: 20
+Fat: 0
+Fiber: 20"
+CGMacros-044_027,CGMacros-044,23.0,3.0,12.0,3.0,57.6,22.0,10.0,2.0,2.0,1,"Carbohydrates:22g
+Protein: 10g
+Fat: 2g
+Fiber: 2g"
+CGMacros-044_028,CGMacros-044,66.0,66.0,10.5,0.0,75.0,20.0,10.0,5.0,10.0,1,"Carbohydrates:20
+Protein: 10
+Fat: 5
+Fiber: 10"
+CGMacros-044_029,CGMacros-044,40.0,76.0,17.0,13.0,51.0,40.0,20.0,10.0,2.0,1,"Carbohydrates:40g
+Protein: 20g
+Fat: 10g
+Fiber: 2g"
+CGMacros-044_031,CGMacros-044,12.0,3.0,7.0,0.0,24.8,20.0,2.0,6.0,2.0,1,Carbohydrates:20g Protein: 2g Fat: 6g Fiber: 2g
+CGMacros-044_032,CGMacros-044,66.0,22.0,42.0,0.0,41.2,0.0,0.0,0.0,0.0,1,"Carbohydrates:0
+Protein: 0
+Fat: 0
+Fiber: 0"
+CGMacros-044_034,CGMacros-044,49.0,10.0,12.0,5.0,119.2,20.0,3.0,2.0,2.0,1,"Carbohydrates:20
+Protein: 3
+Fat: 2
+Fiber: 2"
+CGMacros-044_036,CGMacros-044,17.0,6.0,3.0,0.0,26.2,40.0,20.0,7.0,3.0,1,Carbohydrates:40g Protein: 20g Fat: 7g Fiber: 3g
+CGMacros-044_037,CGMacros-044,24.0,22.0,10.5,0.0,80.2,20.0,10.0,0.0,5.0,1,"Carbohydrates:20g
+Protein: 10g
+Fat: 0g
+Fiber: 5g"
+CGMacros-044_038,CGMacros-044,94.0,44.0,20.0,4.0,73.0,20.0,10.0,10.0,2.0,1,"Carbohydrates:20g
+Protein: 10g
+Fat: 10g
+Fiber: 2g"
+CGMacros-044_040,CGMacros-044,78.0,15.0,7.0,8.0,29.0,20.0,5.0,2.0,2.0,1,"Carbohydrates:20 grams
+Protein: 5 grams
+Fat: 2 grams
+Fiber: 2 grams"
+CGMacros-044_041,CGMacros-044,73.0,22.0,42.0,7.0,52.2,40.0,20.0,10.0,10.0,1,"Carbohydrates:40
+Protein: 20
+Fat: 10
+Fiber: 10"
+CGMacros-045_000,CGMacros-045,66.0,22.0,10.5,0.0,97.8,20.0,20.0,0.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 0g
+Fiber: 2g"
+CGMacros-045_001,CGMacros-045,92.0,17.0,42.0,10.0,-1.6,20.0,20.0,0.0,0.0,1,Carbohydrates:20g Protein: 20g Fat: 0g Fiber: 0g
+CGMacros-045_002,CGMacros-045,66.0,66.0,10.5,0.0,147.6,20.0,10.0,0.0,5.0,1,"Carbohydrates:20g
+Protein: 10g
+Fat: 0g
+Fiber: 5g"
+CGMacros-045_003,CGMacros-045,16.0,66.0,14.0,4.0,37.4,10.0,20.0,10.0,5.0,1,"Carbohydrates:10
+Protein: 20
+Fat: 10
+Fiber: 5"
+CGMacros-045_004,CGMacros-045,66.0,22.0,42.0,0.0,142.2,20.0,20.0,10.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 10g
+Fiber: 2g"
+CGMacros-045_005,CGMacros-045,94.0,12.0,13.0,5.0,163.0,20.0,2.0,0.0,10.0,1,"Carbohydrates:20g
+Protein: 2g
+Fat: 0g
+Fiber: 10g"
+CGMacros-045_006,CGMacros-045,11.0,1.0,0.0,6.0,45.4,20.0,2.0,2.0,2.0,1,"Carbohydrates:20g
+Protein: 2g
+Fat: 2g
+Fiber: 2g"
+CGMacros-045_007,CGMacros-045,73.0,66.0,42.0,7.0,95.0,20.0,20.0,10.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 10g
+Fiber: 2g"
+CGMacros-045_009,CGMacros-045,20.0,2.0,10.0,1.0,71.0,40.0,20.0,0.0,10.0,1,Carbohydrates:40.Protein: 20.Fat: 0.Fiber: 10.
+CGMacros-045_010,CGMacros-045,41.0,38.0,30.0,3.0,36.6,40.0,20.0,10.0,20.0,1,"Carbohydrates:40g
+Protein: 20g
+Fat: 10g
+Fiber: 20g"
+CGMacros-045_011,CGMacros-045,24.0,22.0,10.5,0.0,73.0,20.0,20.0,20.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 20g
+Fiber: 2g"
+CGMacros-045_012,CGMacros-045,93.0,84.0,44.0,4.0,44.0,20.0,20.0,10.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 10g
+Fiber: 2g"
+CGMacros-045_013,CGMacros-045,22.0,2.0,10.0,8.0,121.0,20.0,5.0,2.0,10.0,1,"Carbohydrates:20
+Protein: 5
+Fat: 2
+Fiber: 10"
+CGMacros-045_014,CGMacros-045,66.0,22.0,10.5,0.0,89.4,20.0,20.0,20.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 20g
+Fiber: 2g"
+CGMacros-045_015,CGMacros-045,76.0,22.0,18.5,11.0,39.0,20.0,20.0,20.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 20g
+Fiber: 2g"
+CGMacros-045_016,CGMacros-045,66.0,66.0,10.5,0.0,183.8,40.0,20.0,0.0,20.0,1,"Carbohydrates:40g
+Protein: 20g
+Fat: 0g
+Fiber: 20g"
+CGMacros-045_017,CGMacros-045,40.0,76.0,17.0,13.0,-2.6,15.0,10.0,5.0,10.0,1,Carbohydrates:15.Protein: 10.Fat: 5.Fiber: 10.
+CGMacros-045_019,CGMacros-045,51.0,33.0,10.0,2.0,32.0,20.0,20.0,20.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 20g
+Fiber: 2g"
+CGMacros-045_020,CGMacros-045,66.0,22.0,42.0,0.0,248.6,40.0,20.0,0.0,20.0,1,"Carbohydrates:40g 
+Protein: 20g 
+Fat: 0g 
+Fiber: 20g"
+CGMacros-045_021,CGMacros-045,43.0,20.0,20.0,13.0,42.8,10.0,2.0,0.0,1.0,1,"Carbohydrates:10g
+Protein: 2g
+Fat: 0g
+Fiber: 1g"
+CGMacros-045_022,CGMacros-045,24.0,22.0,10.5,0.0,58.8,200.0,20.0,20.0,20.0,1,"Carbohydrates:200g
+Protein: 20g
+Fat: 20g
+Fiber: 20g"
+CGMacros-045_023,CGMacros-045,94.0,44.0,20.0,4.0,53.4,20.0,2.0,2.0,1.0,1,"Carbohydrates:20g
+Protein: 2g
+Fat: 2g
+Fiber: 1g"
+CGMacros-045_024,CGMacros-045,12.0,4.0,14.0,2.0,126.0,40.0,20.0,10.0,5.0,1,"Carbohydrates:40
+Protein: 20
+Fat: 10
+Fiber: 5"
+CGMacros-045_025,CGMacros-045,73.0,22.0,42.0,7.0,147.67,20.0,10.0,0.0,2.0,1,"Carbohydrates:20g
+Protein: 10g
+Fat: 0g
+Fiber: 2g"
+CGMacros-046_000,CGMacros-046,81.0,88.0,54.5,18.0,10.0,20.0,20.0,10.0,2.0,1,"Carbohydrates:20g 
+Protein: 20g 
+Fat: 10g 
+Fiber: 2g"
+CGMacros-046_001,CGMacros-046,92.0,17.0,42.0,10.0,54.8,10.0,8.0,0.0,1.0,1,"Carbohydrates:10g
+Protein: 8g
+Fat: 0g
+Fiber: 1g"
+CGMacros-046_002,CGMacros-046,16.0,66.0,14.0,4.0,36.8,20.0,10.0,0.0,2.0,1,"Carbohydrates:20g
+Protein: 10g
+Fat: 0g
+Fiber: 2g"
+CGMacros-046_003,CGMacros-046,66.0,22.0,42.0,0.0,119.2,40.0,20.0,10.0,2.0,1,"Carbohydrates:40g
+Protein: 20g
+Fat: 10g
+Fiber: 2g"
+CGMacros-046_004,CGMacros-046,94.0,12.0,13.0,5.0,33.2,20.0,2.0,0.0,2.0,1,"Carbohydrates:20g
+Protein: 2g
+Fat: 0g
+Fiber: 2g"
+CGMacros-046_005,CGMacros-046,44.0,34.0,16.0,0.0,63.0,20.0,20.0,20.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 20g
+Fiber: 2g"
+CGMacros-046_006,CGMacros-046,19.0,32.0,15.0,5.0,38.8,20.0,20.0,0.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 0g
+Fiber: 2g"
+CGMacros-046_008,CGMacros-046,44.0,34.0,16.0,0.0,193.2,20.0,10.0,5.0,2.0,1,"Carbohydrates:20 grams
+Protein: 10 grams
+Fat: 5 grams
+Fiber: 2 grams"
+CGMacros-046_009,CGMacros-046,24.0,22.0,10.5,0.0,108.2,40.0,10.0,6.0,2.0,1,"Carbohydrates:40g
+Protein: 10g
+Fat: 6g
+Fiber: 2g"
+CGMacros-046_011,CGMacros-046,64.0,20.0,20.0,0.0,-2.2,20.0,15.0,6.0,2.0,1,Carbohydrates:20g Protein: 15g Fat: 6g Fiber: 2g
+CGMacros-046_012,CGMacros-046,66.0,22.0,10.5,0.0,171.6,40.0,20.0,10.0,10.0,1,Carbohydrates:40.Protein: 20.Fat: 10.Fiber: 10.
+CGMacros-046_013,CGMacros-046,76.0,22.0,18.5,11.0,77.6,20.0,20.0,20.0,2.0,1,"Carbohydrates:20g 
+Protein: 20g 
+Fat: 20g 
+Fiber: 2g"
+CGMacros-046_015,CGMacros-046,80.0,8.0,33.0,3.0,-0.6,40.0,20.0,10.0,2.0,1,"Carbohydrates:40g
+Protein: 20g
+Fat: 10g
+Fiber: 2g"
+CGMacros-046_016,CGMacros-046,66.0,66.0,10.5,0.0,84.6,40.0,20.0,6.0,10.0,1,Carbohydrates:40.Protein: 20.Fat: 6.Fiber: 10.
+CGMacros-046_017,CGMacros-046,40.0,76.0,17.0,13.0,2.0,10.0,20.0,20.0,2.0,1,"Carbohydrates:10g
+Protein: 20g
+Fat: 20g
+Fiber: 2g"
+CGMacros-046_018,CGMacros-046,35.0,37.0,8.0,2.0,69.8,20.0,20.0,20.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 20g
+Fiber: 2g"
+CGMacros-046_019,CGMacros-046,66.0,22.0,42.0,0.0,130.8,0.0,0.0,0.0,0.0,1,Carbohydrates:0.0g Protein: 0.0g Fat: 0.0g Fiber: 0.0g
+CGMacros-046_020,CGMacros-046,43.0,20.0,20.0,13.0,-0.4,20.0,8.0,0.0,10.0,1,"Carbohydrates:20g
+Protein: 8g
+Fat: 0g
+Fiber: 10g"
+CGMacros-046_021,CGMacros-046,17.0,5.0,8.0,0.0,94.4,20.0,20.0,20.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 20g
+Fiber: 2g"
+CGMacros-046_022,CGMacros-046,24.0,22.0,10.5,0.0,59.4,40.0,20.0,20.0,2.0,1,"Carbohydrates:40g
+Protein: 20g
+Fat: 20g
+Fiber: 2g"
+CGMacros-046_023,CGMacros-046,94.0,44.0,20.0,4.0,58.8,20.0,20.0,0.0,10.0,1,"Carbohydrates:20g 
+Protein: 20g 
+Fat: 0g 
+Fiber: 10g"
+CGMacros-046_024,CGMacros-046,47.0,55.0,25.0,3.0,43.0,20.0,20.0,20.0,2.0,1,"Carbohydrates:20g
+Protein: 20g
+Fat: 20g
+Fiber: 2g"

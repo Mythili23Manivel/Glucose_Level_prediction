@@ -1,0 +1,13 @@
+Variant,Dim,MAE_mean_inc (mg/dL),MAE_Std,RMSE_mean_inc (mg/dL),R2,CI_Low,CI_High,iAUC_MAE (mg*min/dL)
+Predict mean,0,20.34,1.96,26.61,-0.0487,18.22,22.75,2440.9
+Glucose-only (XGB),3,19.48,1.78,25.6,0.0252,17.69,21.49,2337.4
+Carbs-only (XGB),1,18.67,1.74,24.73,0.0909,16.66,21.09,2240.1
+"Raw tabular, no glucose (XGB)",9,18.36,1.5,24.57,0.1007,16.4,20.73,2203.4
+Raw tabular + glucose (XGB),12,16.89,1.35,22.54,0.2372,15.22,18.67,2026.7
+MiniLM nutrition + glucose (XGB),391,16.77,1.54,22.36,0.2517,15.09,18.53,2012.7
+"Image-only (CLIP, Ridge)",512,19.38,1.6,25.56,0.0246,17.47,21.64,2325.3
+"Image+glucose (CLIP, XGB)",515,19.4,1.5,25.58,0.0235,17.6,21.57,2328.5
+"Full fusion (CLIP, XGB)",903,17.95,1.43,23.72,0.1628,16.19,19.91,2154.5
+SigLIP+glucose (XGB),771,19.09,2.02,25.46,0.0383,17.31,21.17,2291.4
+"Full fusion (SigLIP, XGB)",1159,17.9,1.58,23.71,0.1608,16.16,19.87,2147.5
+Deployable (CLIP),7,18.31,1.85,24.23,0.1222,16.53,20.15,2196.8

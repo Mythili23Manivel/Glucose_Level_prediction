@@ -1,0 +1,2 @@
+n_meals,g0_mean,g0_std,g0_median,g0_q25,g0_q75,g0_min,g0_max,n_g0_lt_70,n_g0_lt_80,n_cond_b_hypo_warnings,pct_cond_b_hypo_warnings,n_hypo_when_rising,n_rising_total,n_hypo_when_falling,n_falling_total,g0_mean_warned,g0_min_warned,g0_mean_not_warned,all_1375_n_g0_lt_70,all_1375_g0_min
+60,132.8,35.393344198582334,121.7,111.39999999999999,143.2,83.2,245.6,0,0,33,55.00000000000001,15,21,13,29,132.8181818181818,83.2,132.77777777777777,10,40.0

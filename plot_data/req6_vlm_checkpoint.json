@@ -1,0 +1,36 @@
+{
+  "timestamp": "2026-12-07T14:46:48",
+  "hf_home": "D:\\HF_CACHE",
+  "completed_folds": [
+    1,
+    2
+  ],
+  "stopped_due_to_budget": true,
+  "folds": {
+    "1": {
+      "target_n": 277,
+      "done_n": 277,
+      "complete": true
+    },
+    "2": {
+      "target_n": 279,
+      "done_n": 279,
+      "complete": true
+    },
+    "3": {
+      "target_n": 267,
+      "done_n": 52,
+      "complete": false
+    },
+    "4": {
+      "target_n": 274,
+      "done_n": 0,
+      "complete": false
+    },
+    "5": {
+      "target_n": 278,
+      "done_n": 0,
+      "complete": false
+    }
+  }
+}

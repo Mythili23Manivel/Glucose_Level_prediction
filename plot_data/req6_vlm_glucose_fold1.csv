@@ -1,0 +1,8 @@
+Model,Fold1_N,MAE,RMSE,R2
+Predict mean (Fold 1),277,32.99,44.83,-0.0193
+Glucose-only (Fold 1 OOF),277,30.97,41.94,0.1079
+Carbs-only (Fold 1 OOF),277,29.46,40.54,0.1664
+Deployable CLIP (Fold 1 OOF),277,28.0,38.16,0.2616
+Deployable SigLIP (Fold 1 OOF),277,28.47,38.81,0.2363
+SmolVLM-500M macros + glucose (Zero-Shot -> XGB),277,34.16,47.13,-0.1266
+True 4 macros + glucose (Oracle -> XGB),277,27.1,36.57,0.3219
