@@ -24,6 +24,13 @@ Reproducible code, deterministic participant-grouped cross-validation fold assig
 - `run_camera_ready_vlm.py`: Direct zero-shot macronutrient estimation and downstream glucose prediction using `HuggingFaceTB/SmolVLM-500M-Instruct` on Outer Fold 1 (277 meals, 9 participants) vs. CLIP-Ridge and SigLIP-Ridge (`plot_data/req6_vlm_*`).
 - `run_camera_ready_vlm_multifold.py`: Checkpoint-enabled multi-fold SmolVLM runner & aggregator that preserves Fold 1 results (`qint8`), runs remaining outer folds (`float32`), and aggregates completed-fold metrics (`plot_data/req6_vlm_multifold_*`).
 - `run_camera_ready_gen_audit.py`: Checkpoint-enabled safety and grounding audit across balanced stratified test meals (`--n-per-stratum 3` -> 18 meals, 180 native `float32` outputs; configurable up to 60 meals) $\times$ 5 conditions (`A`, `B`, `C`, `D`, `D_template`) at full 512-token budget for `Qwen/Qwen2.5-0.5B-Instruct` and `Qwen/Qwen2.5-1.5B-Instruct`, exporting a 30-sample blinded sheet for clinician rating (`plot_data/human_rating_sample_blinded_v2.csv`).
+- `app.py` & `index.html`: Offline-capable interactive conference demo (`http://localhost:8000/index.html`) serving all verified experiment CSVs via `/api/demo-data`, CGMacros meal photos via `/api/meal-image`, side-by-side Qwen2.5-0.5B/1.5B audit outputs, and manuscript figures.
+
+## Quick Interactive Demo (Works Immediately With Repository CSVs)
+```bash
+python app.py
+```
+Then open `http://localhost:8000/index.html` (extract CGMacros locally to `data/meals_clean.csv` + `CGMacros_dateshifted365/` to display meal photographs alongside the verified model outputs).
 
 ## Setup & Reproduction
 

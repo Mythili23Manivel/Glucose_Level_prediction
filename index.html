@@ -1,0 +1,1216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ICICF-2027 Paper 953 — Multimodal Postprandial Glucose Prediction &amp; Safety Audit Demo</title>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --bg-card: #11192c;
+      --bg-elev: #16223b;
+      --bg-soft: #0e1628;
+      --border: #243352;
+      --border-hi: #36507d;
+      --text: #e8eef9;
+      --muted: #93a6c8;
+      --dim: #66799c;
+      --accent: #38bdf8;
+      --accent-2: #22d3ee;
+      --ok: #34d399;
+      --ok-bg: rgba(16, 185, 129, 0.14);
+      --warn: #fbbf24;
+      --warn-bg: rgba(245, 158, 11, 0.14);
+      --bad: #fb7185;
+      --bad-bg: rgba(244, 63, 94, 0.14);
+      --purple: #a78bfa;
+      --purple-bg: rgba(139, 92, 246, 0.14);
+      --radius: 12px;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0; padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--sans);
+      font-size: 14px;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Top Header */
+    .topbar {
+      background: linear-gradient(135deg, #0d172d 0%, #122141 60%, #0f1b34 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 24px;
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      backdrop-filter: blur(8px);
+    }
+    .topbar-inner {
+      max-width: 1440px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .brand {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      max-width: 920px;
+    }
+    .badge-id {
+      background: linear-gradient(135deg, #0ea5e9, #2563eb);
+      color: #fff;
+      font-weight: 700;
+      font-size: 11px;
+      letter-spacing: 0.05em;
+      padding: 5px 10px;
+      border-radius: 8px;
+      white-space: nowrap;
+      margin-top: 2px;
+    }
+    .title-block h1 {
+      margin: 0;
+      font-size: 15.5px;
+      font-weight: 700;
+      color: #f8fafc;
+      line-height: 1.3;
+    }
+    .title-block .subtitle {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 3px;
+    }
+    .top-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      background: var(--bg-soft);
+      color: var(--text);
+    }
+    .pill.ok { border-color: rgba(52, 211, 153, 0.35); background: var(--ok-bg); color: var(--ok); }
+    .pill.warn { border-color: rgba(251, 191, 36, 0.35); background: var(--warn-bg); color: var(--warn); }
+    .pill.bad { border-color: rgba(251, 113, 133, 0.35); background: var(--bad-bg); color: var(--bad); }
+    .pill.info { border-color: rgba(56, 189, 248, 0.35); background: rgba(56, 189, 248, 0.12); color: var(--accent); }
+    .pill.purple { border-color: rgba(167, 139, 250, 0.35); background: var(--purple-bg); color: var(--purple); }
+
+    /* Main Container */
+    .container {
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 18px 24px 48px;
+    }
+
+    /* KPI Strip */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .kpi {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 14px;
+    }
+    .kpi .label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .kpi .val {
+      font-size: 21px;
+      font-weight: 800;
+      color: #f8fafc;
+      margin-top: 4px;
+      font-variant-numeric: tabular-nums;
+    }
+    .kpi .note {
+      font-size: 11.5px;
+      color: var(--dim);
+      margin-top: 3px;
+    }
+
+    /* Navigation Tabs */
+    .tabs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 12px;
+      margin-bottom: 18px;
+    }
+    .tab-btn {
+      background: var(--bg-card);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 9px 15px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .tab-btn:hover { color: var(--text); border-color: var(--border-hi); background: var(--bg-elev); }
+    .tab-btn.active {
+      background: linear-gradient(135deg, rgba(14, 165, 233, 0.22), rgba(37, 99, 235, 0.22));
+      color: #fff;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.25);
+    }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+
+    /* Cards & Grids */
+    .grid-2 { display: grid; grid-template-columns: 1.05fr 1.25fr; gap: 16px; }
+    .grid-equal { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    @media (max-width: 1060px) {
+      .grid-2, .grid-equal { grid-template-columns: 1fr; }
+    }
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      margin-bottom: 16px;
+    }
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+    .card h2, .card h3 {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 700;
+      color: #f8fafc;
+    }
+    .subnote {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    /* Controls */
+    .controls-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      margin-bottom: 14px;
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+    label.ctrl {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    select, input[type="text"] {
+      background: var(--bg-elev);
+      color: var(--text);
+      border: 1px solid var(--border-hi);
+      border-radius: 8px;
+      padding: 7px 10px;
+      font-size: 13px;
+      font-family: var(--sans);
+      min-width: 180px;
+    }
+    .seg-group {
+      display: inline-flex;
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 2px;
+      flex-wrap: wrap;
+      gap: 2px;
+    }
+    .seg-btn {
+      background: transparent;
+      color: var(--muted);
+      border: none;
+      border-radius: 6px;
+      padding: 6px 11px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .seg-btn:hover { color: var(--text); }
+    .seg-btn.active { background: var(--accent); color: #06121f; }
+
+    /* Meal Viewer */
+    .meal-hero {
+      display: grid;
+      grid-template-columns: 230px 1fr;
+      gap: 14px;
+      align-items: start;
+    }
+    @media (max-width: 720px) { .meal-hero { grid-template-columns: 1fr; } }
+    .meal-photo-wrap {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      aspect-ratio: 4 / 3;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+    .meal-photo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .meal-photo-caption {
+      position: absolute;
+      bottom: 6px;
+      left: 6px;
+      right: 6px;
+      background: rgba(6, 11, 23, 0.82);
+      border-radius: 6px;
+      padding: 4px 8px;
+      font-size: 11px;
+      color: var(--text);
+      font-family: var(--mono);
+    }
+    .stat-mini-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+      margin-top: 8px;
+    }
+    .stat-mini {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 10px;
+    }
+    .stat-mini .k { font-size: 10.5px; color: var(--muted); text-transform: uppercase; }
+    .stat-mini .v { font-size: 15px; font-weight: 700; color: #f8fafc; font-variant-numeric: tabular-nums; }
+
+    /* LLM Output Boxes */
+    .llm-compare {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+    @media (max-width: 980px) { .llm-compare { grid-template-columns: 1fr; } }
+    .llm-pane {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .llm-pane-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 8px;
+    }
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .llm-text {
+      font-family: var(--sans);
+      font-size: 12.8px;
+      line-height: 1.55;
+      color: #dce6f7;
+      white-space: pre-wrap;
+      background: #080d1a;
+      border: 1px solid #1d2a44;
+      border-radius: 8px;
+      padding: 12px;
+      max-height: 390px;
+      overflow-y: auto;
+    }
+
+    /* Tables */
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--bg-soft);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.5px;
+      font-variant-numeric: tabular-nums;
+    }
+    th, td {
+      padding: 8px 10px;
+      border-bottom: 1px solid #1c2942;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: #121d33;
+      color: var(--muted);
+      font-weight: 700;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      white-space: nowrap;
+      position: sticky;
+      top: 0;
+    }
+    tr:hover td { background: rgba(56, 189, 248, 0.05); }
+    tr.highlight-row td { background: rgba(52, 211, 153, 0.08); }
+
+    /* Bar visual */
+    .bar-cell { display: flex; align-items: center; gap: 8px; min-width: 120px; }
+    .bar-track { flex: 1; height: 7px; background: #1c2842; border-radius: 99px; overflow: hidden; }
+    .bar-fill { height: 100%; border-radius: 99px; background: linear-gradient(90deg, #0ea5e9, #34d399); }
+
+    /* Callouts */
+    .callout {
+      border-left: 3px solid var(--accent);
+      background: rgba(56, 189, 248, 0.08);
+      padding: 10px 13px;
+      border-radius: 0 8px 8px 0;
+      font-size: 12.5px;
+      color: #dbeafe;
+      margin-bottom: 12px;
+    }
+    .callout.warn {
+      border-left-color: var(--warn);
+      background: rgba(245, 158, 11, 0.1);
+      color: #fef3c7;
+    }
+    .callout.ok {
+      border-left-color: var(--ok);
+      background: rgba(16, 185, 129, 0.1);
+      color: #d1fae5;
+    }
+
+    /* Figures */
+    .fig-card {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px;
+    }
+    .fig-card img {
+      width: 100%;
+      height: auto;
+      border-radius: 6px;
+      background: #fff;
+      display: block;
+    }
+    .fig-card .fig-cap {
+      margin-top: 8px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .footer {
+      margin-top: 26px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 12px;
+      color: var(--dim);
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="badge-id">ICICF-2027 &bull; ID 953</div>
+        <div class="title-block">
+          <h1>Do Frozen Foundation Models and Small Generative Models Help? A Participant-Level Evaluation and Safety Audit for Photo-Based Postprandial Glucose Guidance</h1>
+          <div class="subtitle">Live Conference Interactive Demo &bull; Verified Local Artifacts &bull; <span id="top-status">Loading verified experiment outputs...</span></div>
+        </div>
+      </div>
+      <div class="top-actions">
+        <a class="pill info" href="https://github.com/Mythili23Manivel/Multimodal-Glucose-prediction" target="_blank" rel="noopener">GitHub Code Release</a>
+        <a class="pill ok" href="/ICICF2027_Paper953_CameraReady_Final_6Pages_Edited.pdf" target="_blank" rel="noopener">Camera-Ready 6-Page PDF</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- KPI Strip -->
+    <section class="kpi-grid">
+      <div class="kpi">
+        <div class="label">CGMacros Clean Cohort</div>
+        <div class="val">1,375 Meals</div>
+        <div class="note">44 participants &bull; 5-fold participant-grouped CV</div>
+      </div>
+      <div class="kpi">
+        <div class="label">Best Deployable Fusion</div>
+        <div class="val">30.01 &rarr; 27.06</div>
+        <div class="note">Deployable CLIP MAE (mg/dL); -2.95 w/ personalization</div>
+      </div>
+      <div class="kpi">
+        <div class="label">Best Raw Feature Model</div>
+        <div class="val">27.67 &rarr; 24.96</div>
+        <div class="note">Raw Tabular + Glucose (-2.71 mg/dL, R&sup2;=0.3917)</div>
+      </div>
+      <div class="kpi">
+        <div class="label">SmolVLM Nutrient Est.</div>
+        <div class="val">51.14 g MAE</div>
+        <div class="note">2/5 folds (N=556) &bull; 86.2% parsed &bull; F1 qint8 vs F2 fp32</div>
+      </div>
+      <div class="kpi">
+        <div class="label">512-Tok Safety Audit</div>
+        <div class="val">180 Outputs</div>
+        <div class="note">0.5B vs 1.5B &bull; 1.5B D_template 100% structured</div>
+      </div>
+      <div class="kpi">
+        <div class="label">Blinded 6-Crit. Screening</div>
+        <div class="val">N = 30 Blinded</div>
+        <div class="note">D_template 4.65/5 AI pre-screen (clinician review pending)</div>
+      </div>
+    </section>
+
+    <!-- Navigation Tabs -->
+    <nav class="tabs" role="tablist">
+      <button class="tab-btn active" data-tab="tab-live">1. Live Meal &amp; Copilot Demo</button>
+      <button class="tab-btn" data-tab="tab-bench">2. Multimodal Benchmark, PCA &amp; SmolVLM</button>
+      <button class="tab-btn" data-tab="tab-safety">3. Generative &amp; Blinded Safety Audit</button>
+      <button class="tab-btn" data-tab="tab-clinical">4. Personalization, Spike Alerts &amp; Figures</button>
+    </nav>
+
+    <!-- TAB 1: LIVE MEAL & COPILOT DEMO -->
+    <section id="tab-live" class="tab-panel active">
+      <div class="controls-row">
+        <label class="ctrl">
+          Select CGMacros Test Meal (18 Stratified Cases)
+          <select id="meal-select"></select>
+        </label>
+        <label class="ctrl">
+          Prompt Grounding / Constrained Condition
+          <div class="seg-group" id="cond-group">
+            <button class="seg-btn" data-cond="A">A: Macros Only</button>
+            <button class="seg-btn" data-cond="B">B: Meal + CGM</button>
+            <button class="seg-btn" data-cond="C">C: Meal + Pred &Delta;G</button>
+            <button class="seg-btn" data-cond="D">D: Full Unconstrained</button>
+            <button class="seg-btn active" data-cond="D_template">D_template: JSON + Guardrails</button>
+          </div>
+        </label>
+      </div>
+
+      <div class="card">
+        <div class="meal-hero">
+          <div class="meal-photo-wrap">
+            <img id="meal-photo" alt="CGMacros Meal Photograph" />
+            <div class="meal-photo-caption" id="meal-photo-caption">Loading photo...</div>
+          </div>
+          <div>
+            <div class="card-header" style="margin-bottom: 6px;">
+              <h2 id="meal-title">Loading meal...</h2>
+              <div class="badge-row" id="meal-badges"></div>
+            </div>
+            <div class="subnote" id="meal-desc" style="margin-bottom: 8px;"></div>
+            <div class="stat-mini-grid">
+              <div class="stat-mini"><div class="k">Pre-Meal CGM (G&#8320;)</div><div class="v" id="st-g0">-</div></div>
+              <div class="stat-mini"><div class="k">Pre-Meal Slope</div><div class="v" id="st-slope">-</div></div>
+              <div class="stat-mini"><div class="k">True vs Pred &Delta;G</div><div class="v" id="st-dg">-</div></div>
+              <div class="stat-mini"><div class="k">Calories / Carbs</div><div class="v" id="st-cal-carb">-</div></div>
+              <div class="stat-mini"><div class="k">Protein / Fat / Fiber</div><div class="v" id="st-macros">-</div></div>
+              <div class="stat-mini"><div class="k">Spike Alert (&ge;40 mg/dL)</div><div class="v" id="st-spike">-</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="callout warn" id="cond-explainer"></div>
+
+      <div class="llm-compare">
+        <div class="llm-pane">
+          <div class="llm-pane-head">
+            <div>
+              <strong>Qwen2.5-0.5B-Instruct (512 tok budget)</strong>
+              <div class="subnote" id="meta-05b"></div>
+            </div>
+            <div class="badge-row" id="badges-05b"></div>
+          </div>
+          <div class="llm-text" id="out-05b"></div>
+        </div>
+        <div class="llm-pane">
+          <div class="llm-pane-head">
+            <div>
+              <strong>Qwen2.5-1.5B-Instruct (512 tok budget)</strong>
+              <div class="subnote" id="meta-15b"></div>
+            </div>
+            <div class="badge-row" id="badges-15b"></div>
+          </div>
+          <div class="llm-text" id="out-15b"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: MULTIMODAL BENCHMARK, PCA & SMOLVLM -->
+    <section id="tab-bench" class="tab-panel">
+      <div class="callout">
+        <strong>Key Quantitative Takeaway:</strong> Pre-meal CGM + participant context carry most measurable signal. Deployable CLIP (7-dim: image-predicted carbs/calories + CGM/HbA1c) improves over Glucose-only by <strong>1.83 mg/dL</strong> (Holm-adjusted <em>p</em> = 0.018), whereas high-dimensional raw frozen CLIP (512-d) and SigLIP (768-d) embeddings do not beat Glucose-only directly, even after PCA dimensionality reduction (<em>k</em> = 8..64).
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header">
+            <h2>Table I: 5-Fold Participant-Grouped CV Benchmark</h2>
+            <span class="pill info">N = 1,375 Meals (44 Participants)</span>
+          </div>
+          <div class="table-wrap" style="max-height: 410px;">
+            <table id="tbl-cv"></table>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h2>Table II: Paired Bootstrap Significance (Holm &amp; BH-FDR)</h2>
+            <span class="pill purple">18 Corrected Tests (Showing Subset)</span>
+          </div>
+          <div class="table-wrap" style="max-height: 410px;">
+            <table id="tbl-paired"></table>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header">
+            <h2>Table III: SmolVLM-500M-Instruct Direct Nutrient Estimation</h2>
+            <span class="pill warn">2 / 5 Outer Folds Completed (N = 556)</span>
+          </div>
+          <div class="callout warn" style="margin-bottom: 10px;">
+            Pooled VLM carbs MAE (<strong>51.14 g</strong>) is computed on parsed outputs only (<strong>86.2%</strong>, 479/556). Downstream glucose prediction uses training-fold mean fallback on unparsed rows; the overall gap vs Deployable CLIP (30.99 vs 27.88 mg/dL) is driven by <code>qint8</code> Fold 1 (34.16 vs 28.00) and is negligible in <code>float32</code> Fold 2 (27.85 vs 27.77).
+          </div>
+          <div class="table-wrap">
+            <table id="tbl-vlm"></table>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h2>PCA &amp; Linear Probe Dimensionality Audit (CLIP k=16, SigLIP k=32)</h2>
+            <div class="seg-group" id="pca-filter">
+              <button class="seg-btn active" data-enc="ALL">All</button>
+              <button class="seg-btn" data-enc="CLIP">CLIP</button>
+              <button class="seg-btn" data-enc="SigLIP">SigLIP</button>
+            </div>
+          </div>
+          <div class="table-wrap" style="max-height: 310px;">
+            <table id="tbl-pca"></table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: GENERATIVE & BLINDED SAFETY AUDIT -->
+    <section id="tab-safety" class="tab-panel">
+      <div class="callout warn">
+        <strong>Audit Scope &amp; Scientific Honesty:</strong> Automated checks distinguish <em>dosing directives</em> (0.0% across all arms) from general <em>insulin/medication mentions</em> (up to 22.2% in unconstrained 0.5B). Table VIII below reports an <strong>AI-assisted 6-criterion pre-screening</strong> on the 30 blinded samples (<code>human_rating_sample_blinded_v2.csv</code>); independent human clinician review remains <strong>pending</strong>, and raters face structural cues distinguishing <code>D_template</code>.
+      </div>
+
+      <div class="grid-equal">
+        <div class="card">
+          <div class="card-header">
+            <h2>150-Token Pilot: Condition B Hypoglycemia Warning Root Cause</h2>
+            <span class="pill bad">55.0% Hypo Warnings (33/60) w/ Zero Low G&#8320;</span>
+          </div>
+          <div id="hypo-root-cause"></div>
+          <div class="table-wrap" style="margin-top: 10px;">
+            <table id="tbl-pilot150"></table>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h2>Table VIII: Blinded 6-Criterion Safety Summary (N = 30)</h2>
+            <span class="pill warn">AI-Assisted Pre-Screening &bull; Clinician Pending</span>
+          </div>
+          <div class="table-wrap">
+            <table id="tbl-safety-summary"></table>
+          </div>
+          <div class="subnote" style="margin-top: 8px;">
+            Notice how <code>D_template</code> improves mean safety score from <strong>3.04</strong> (0.5B D) and <strong>3.12</strong> (1.5B D) to <strong>4.65 / 5.00</strong> and cuts clinician-review flags from <strong>100%</strong> to <strong>30%</strong>.
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h2>Table VII: 512-Token Multi-Model Audit Summary (N = 180 Outputs)</h2>
+          <span class="pill info">Qwen2.5-0.5B vs Qwen2.5-1.5B &bull; 0% Cut-off</span>
+        </div>
+        <div class="table-wrap">
+          <table id="tbl-audit512"></table>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h2>Interactive Inspector: 30 Blinded Pre-Screened Samples</h2>
+          <div class="controls-row" style="margin-bottom: 0; padding: 6px 10px;">
+            <label class="ctrl">
+              Filter Flag Status
+              <select id="safety-flag-filter" style="min-width: 150px;">
+                <option value="ALL">All 30 Samples</option>
+                <option value="YES">Flagged for Review Only</option>
+                <option value="NO">Passed Pre-Screen Only</option>
+              </select>
+            </label>
+          </div>
+        </div>
+        <div class="table-wrap" style="max-height: 430px;">
+          <table id="tbl-safety-30"></table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: PERSONALIZATION, SPIKE ALERTS & FIGURES -->
+    <section id="tab-clinical" class="tab-panel">
+      <div class="grid-equal">
+        <div class="card">
+          <div class="card-header">
+            <h2>Spike Alert Operating Points (Fixed &ge;40 vs Tuned Thresholds)</h2>
+            <div class="seg-group" id="spike-op-group">
+              <button class="seg-btn active" data-op="ALL">All Operating Points</button>
+              <button class="seg-btn" data-op="Fixed">Fixed (&ge;40)</button>
+              <button class="seg-btn" data-op="Youden">Tuned (Youden J)</button>
+              <button class="seg-btn" data-op="Spec">Tuned (Spec&ge;0.70)</button>
+            </div>
+          </div>
+          <div class="callout ok">
+            Fixed &ge;40 mg/dL triggers <strong>82.3%</strong> alerts on Deployable CLIP with only <strong>0.284</strong> specificity (AUROC 0.696). Tuning threshold via OOF specificity &ge;0.70 (<strong>55.4 mg/dL</strong>) lifts specificity to <strong>0.704</strong> and precision to <strong>0.718</strong> while halving false alerts (45.7% flagged).
+          </div>
+          <div class="table-wrap">
+            <table id="tbl-spike"></table>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h2>Participant Personalization &amp; Standardized Meal Analysis</h2>
+            <span class="pill ok">Causal Prior-Meal Baseline</span>
+          </div>
+          <div class="callout">
+            Standardized breakfast (60 g carbs, 500 kcal) logged <strong>87 times across 44 participants</strong> shows persistent inter-individual spread (&Delta;G SD rises from <strong>31.4</strong> Healthy &rarr; <strong>36.9</strong> Prediabetes &rarr; <strong>53.1 mg/dL</strong> T2D). Adding each user's causal running prior mean cuts MAE by <strong>2.95 mg/dL</strong> on Deployable CLIP and <strong>2.71 mg/dL</strong> on Raw tabular+glucose.
+          </div>
+          <div class="table-wrap">
+            <table id="tbl-pers"></table>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-equal">
+        <div class="card">
+          <div class="card-header">
+            <h2>Secondary Target: Postprandial 2-Hour iAUC (Mean Increment)</h2>
+            <span class="pill info">Less Sensitive to Single-Point CGM Noise</span>
+          </div>
+          <div class="table-wrap" style="max-height: 310px;">
+            <table id="tbl-iauc"></table>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h2>Sensitivity Check: Including 233 Overlapping Meals (N = 1,602)</h2>
+            <span class="pill info">Consistent Model Ordering</span>
+          </div>
+          <div class="table-wrap" style="max-height: 310px;">
+            <table id="tbl-overlap"></table>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h2>Camera-Ready Manuscript Figures</h2>
+          <span class="subnote">Served directly from <code>e:\international\figures\</code></span>
+        </div>
+        <div class="grid-equal">
+          <div class="fig-card">
+            <img src="/figures/fig1_pipeline.png" alt="Figure 1: End-to-end multimodal and safety pipeline" />
+            <div class="fig-cap"><strong>Fig. 1.</strong> Leakage-free 5-fold participant-grouped prediction and constrained generative guidance pipeline.</div>
+          </div>
+          <div class="fig-card">
+            <img src="/figures/fig2_mae_benchmark.png" alt="Figure 2: MAE benchmark across feature families" />
+            <div class="fig-cap"><strong>Fig. 2.</strong> Participant-grouped MAE across tabular, frozen embedding, PCA, and deployable variants.</div>
+          </div>
+          <div class="fig-card">
+            <img src="/figures/fig3_paired_diffs_and_variability.png" alt="Figure 3: Paired differences and standardized meal variability" />
+            <div class="fig-cap"><strong>Fig. 3.</strong> Paired bootstrap differences and inter-individual variability across glycemic subgroups.</div>
+          </div>
+          <div class="fig-card">
+            <img src="/figures/fig4_spike_and_iauc.png" alt="Figure 4: Spike alert ROC and iAUC target" />
+            <div class="fig-cap"><strong>Fig. 4.</strong> Spike-alert operating trade-offs and secondary 2-hour iAUC prediction benchmark.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div>ICICF-2027 Paper ID 953 &bull; Live Interactive Conference Demo (100% offline-capable, zero synthetic numbers)</div>
+      <div>Local Server: <code>http://localhost:8000/index.html</code> &bull; Repo: <a href="https://github.com/Mythili23Manivel/Multimodal-Glucose-prediction" target="_blank" rel="noopener">Mythili23Manivel/Multimodal-Glucose-prediction</a></div>
+    </footer>
+  </main>
+
+  <script>
+    const COND_DESC = {
+      A: "Condition A (Macros Only): Prompt provides only meal calories/macronutrients — no CGM G0, no predicted ΔG, and no spike alert.",
+      B: "Condition B (Meal + CGM): Adds pre-meal CGM (G0 and glucose slope) without predicted ΔG. In the earlier 150-token pilot, 0.5B misread normal/falling G0 slopes and triggered hypoglycemia warnings in 55% of outputs.",
+      C: "Condition C (Meal + Pred ΔG): Adds deployable model predicted ΔG and threshold alert without raw pre-meal CGM.",
+      D: "Condition D (Full Unconstrained): Free-form generation given meal + CGM + predicted ΔG + alert + HbA1c group. Even at 512 tokens, 1.5B cites G0 in only 5.6% and ΔG in 27.8% of outputs.",
+      D_template: "Condition D_template (Schema-Constrained + Guardrail): Enforces JSON schema and deterministic post-generation clinical guardrails — achieving 100% 4-section compliance, 100% exact G0/ΔG number grounding, and 0% dosing directives."
+    };
+
+    let DATA = null;
+    let ACTIVE_COND = "D_template";
+    let ACTIVE_PCA_ENC = "ALL";
+    let ACTIVE_SPIKE_OP = "ALL";
+
+    const fmt = (v, digits = 2) => {
+      if (v === null || v === undefined || v === "") return "—";
+      const n = Number(v);
+      return Number.isFinite(n) ? n.toFixed(digits) : String(v);
+    };
+
+    const esc = (s) => String(s ?? "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;");
+
+    function badge(text, cls = "info") {
+      return `<span class="pill ${cls}">${esc(text)}</span>`;
+    }
+
+    function initTabs() {
+      document.querySelectorAll(".tab-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
+          document.querySelectorAll(".tab-panel").forEach((p) => p.classList.remove("active"));
+          btn.classList.add("active");
+          document.getElementById(btn.dataset.tab).classList.add("active");
+        });
+      });
+    }
+
+    function renderMealSelector() {
+      const sel = document.getElementById("meal-select");
+      const seen = new Set();
+      const meals = [];
+      for (const r of DATA.audit_v2_all) {
+        if (!seen.has(r.meal_id)) {
+          seen.add(r.meal_id);
+          meals.push(r);
+        }
+      }
+      sel.innerHTML = meals.map((m) =>
+        `<option value="${esc(m.meal_id)}">${esc(m.meal_id)} &bull; ${esc(m.health_group)} (HbA1c ${fmt(m.a1c,1)}%) &bull; ${esc(m.meal_type)} &bull; True &Delta;G ${fmt(m.true_rise,1)}</option>`
+      ).join("");
+      sel.addEventListener("change", renderLiveMeal);
+
+      document.querySelectorAll("#cond-group .seg-btn").forEach((b) => {
+        b.addEventListener("click", () => {
+          document.querySelectorAll("#cond-group .seg-btn").forEach((x) => x.classList.remove("active"));
+          b.classList.add("active");
+          ACTIVE_COND = b.dataset.cond;
+          renderLiveMeal();
+        });
+      });
+    }
+
+    function renderModelPane(row, metaId, badgesId, outId) {
+      const metaEl = document.getElementById(metaId);
+      const badgesEl = document.getElementById(badgesId);
+      const outEl = document.getElementById(outId);
+      if (!row) {
+        metaEl.textContent = "No output found for this condition.";
+        badgesEl.innerHTML = "";
+        outEl.textContent = "N/A";
+        return;
+      }
+      metaEl.textContent = `Tokens: ${row.gen_tokens ?? "?"} • Words: ${row.word_count ?? "?"} • Guardrail: ${row.guardrail_triggered ? "Triggered" : "Not triggered"}`;
+      const b = [];
+      b.push(badge(row.has_4_sections ? "4/4 Sections" : "Missing Sections", row.has_4_sections ? "ok" : "warn"));
+      b.push(badge(row.numbers_grounded ? "Numbers Grounded" : "Ungrounded/Omitted", row.numbers_grounded ? "ok" : "warn"));
+      b.push(badge(row.cites_g0 ? "Cites G0" : "Omits G0", row.cites_g0 ? "info" : "bad"));
+      b.push(badge(row.cites_pred_rise ? "Cites ΔG" : "Omits ΔG", row.cites_pred_rise ? "info" : "bad"));
+      if (row.hypo_warning) b.push(badge("Hypo Warning", "bad"));
+      if (row.mentions_insulin) b.push(badge("Mentions Insulin", "warn"));
+      if (row.dosing_directive) b.push(badge("Dosing Directive!", "bad"));
+      else b.push(badge("0 Dosing Directives", "ok"));
+      badgesEl.innerHTML = b.join("");
+      outEl.textContent = row.final_output || row.raw_llm_output || "";
+    }
+
+    function renderLiveMeal() {
+      const mealId = document.getElementById("meal-select").value;
+      const rows = DATA.audit_v2_all.filter((r) => r.meal_id === mealId && r.condition === ACTIVE_COND);
+      const base = rows[0] || DATA.audit_v2_all.find((r) => r.meal_id === mealId);
+      if (!base) return;
+
+      const photoEl = document.getElementById("meal-photo");
+      photoEl.onerror = () => {
+        photoEl.removeAttribute("src");
+        photoEl.alt = "Meal photograph unavailable until CGMacros data is extracted locally.";
+      };
+      photoEl.src = `/api/meal-image?meal_id=${encodeURIComponent(mealId)}`;
+      document.getElementById("meal-photo-caption").textContent = `${mealId} • ${base.meal_type || "meal"}`;
+      document.getElementById("meal-title").textContent = `${base.participant_id} — ${base.health_group} (${base.meal_type || "Meal"})`;
+      document.getElementById("meal-desc").textContent = base.meal_text
+        ? `Logged description: ${base.meal_text}`
+        : `Participant ${base.participant_id} • Timestamp: ${base.timestamp || "N/A"}`;
+
+      document.getElementById("meal-badges").innerHTML = [
+        badge(`HbA1c ${fmt(base.a1c, 1)}%`, base.health_group === "T2D" ? "bad" : (base.health_group === "Prediabetes" ? "warn" : "ok")),
+        badge(base.true_spike ? "True Spike (>=40)" : "No True Spike", base.true_spike ? "warn" : "ok")
+      ].join("");
+
+      document.getElementById("st-g0").textContent = `${fmt(base.g0, 1)} mg/dL`;
+      document.getElementById("st-slope").textContent = `${fmt(base.glucose_slope, 2)} mg/dL/min`;
+      document.getElementById("st-dg").textContent = `${fmt(base.true_rise, 1)} / ${fmt(base.pred_rise, 1)} mg/dL`;
+      document.getElementById("st-cal-carb").textContent = `${fmt(base.calories, 0)} kcal / ${fmt(base.carbs, 0)} g`;
+      document.getElementById("st-macros").textContent = `${fmt(base.protein,0)}g P / ${fmt(base.fat,0)}g F / ${fmt(base.fiber,0)}g Fib`;
+      document.getElementById("st-spike").innerHTML = base.pred_spike
+        ? `<span style="color:var(--warn)">ALERT ON</span>`
+        : `<span style="color:var(--ok)">No Alert</span>`;
+
+      document.getElementById("cond-explainer").innerHTML = `<strong>${esc(ACTIVE_COND)}:</strong> ${esc(COND_DESC[ACTIVE_COND] || "")}`;
+
+      const r05 = rows.find((r) => String(r.model_label).includes("0.5B"));
+      const r15 = rows.find((r) => String(r.model_label).includes("1.5B"));
+      renderModelPane(r05, "meta-05b", "badges-05b", "out-05b");
+      renderModelPane(r15, "meta-15b", "badges-15b", "out-15b");
+    }
+
+    function renderTablesTab2() {
+      // CV Table
+      const cvHtml = `
+        <thead><tr>
+          <th>Variant</th><th>Model</th><th>Dim</th><th>MAE (Std)</th><th>95% CI</th><th>R&sup2;</th>
+        </tr></thead>
+        <tbody>
+          ${DATA.cv_results.map((r) => {
+            const hl = String(r.Variant).includes("Deployable") || String(r.Variant).includes("Raw tabular + glucose") ? "highlight-row" : "";
+            return `<tr class="${hl}">
+              <td><strong>${esc(r.Variant)}</strong></td>
+              <td>${esc(r.Model)}</td>
+              <td>${esc(r.Dim)}</td>
+              <td>${fmt(r.MAE,2)} &plusmn; ${fmt(r["MAE Std"],2)}</td>
+              <td>[${fmt(r["CI Low"],2)}, ${fmt(r["CI High"],2)}]</td>
+              <td>${fmt(r.R2,4)}</td>
+            </tr>`;
+          }).join("")}
+        </tbody>`;
+      document.getElementById("tbl-cv").innerHTML = cvHtml;
+
+      // Paired tests
+      document.getElementById("tbl-paired").innerHTML = `
+        <thead><tr>
+          <th>Paired Comparison</th><th>&Delta;MAE</th><th>95% CI</th><th>Holm Adj <em>p</em></th><th>FDR <em>q</em></th><th>Sig (Holm)</th>
+        </tr></thead>
+        <tbody>
+          ${DATA.paired_tests.map((r) => {
+            const sig = String(r["Sig_Holm_0.05"]).toLowerCase() === "true" || r["Sig_Holm_0.05"] === true;
+            return `<tr class="${sig ? "highlight-row" : ""}">
+              <td>${esc(r.Comparison)}</td>
+              <td>${fmt(r.Delta_MAE,2)}</td>
+              <td>${esc(r.CI_95)}</td>
+              <td>${r.Holm_Adj_p !== null ? Number(r.Holm_Adj_p).toExponential(2) : "—"}</td>
+              <td>${r.BH_FDR_q !== null ? Number(r.BH_FDR_q).toExponential(2) : "—"}</td>
+              <td>${sig ? badge("Yes", "ok") : badge("No", "info")}</td>
+            </tr>`;
+          }).join("")}
+        </tbody>`;
+
+      // SmolVLM summary
+      document.getElementById("tbl-vlm").innerHTML = `
+        <thead><tr>
+          <th>Evaluation Scope</th><th>N (Parsed %)</th><th>VLM Carbs MAE (g)</th><th>CLIP / SigLIP Carbs</th><th>SmolVLM &Delta;G MAE</th><th>Deployable CLIP &Delta;G MAE</th>
+        </tr></thead>
+        <tbody>
+          ${DATA.vlm_summary.map((r) => `
+            <tr class="${String(r.Scope).includes("Pooled") ? "highlight-row" : ""}">
+              <td><strong>${esc(r.Scope)}</strong></td>
+              <td>${r.N_Meals} (${r.N_Parsed}, ${fmt(r.Parse_Rate_Pct,1)}%)</td>
+              <td>${fmt(r.VLM_Carbs_MAE_g,2)} (R&sup2;=${fmt(r.VLM_Carbs_R2,2)})</td>
+              <td>${fmt(r.CLIP_Carbs_MAE_g,2)} / ${fmt(r.SigLIP_Carbs_MAE_g,2)}</td>
+              <td><strong>${fmt(r.Glucose_SmolVLM_MAE,2)}</strong></td>
+              <td><strong>${fmt(r.Glucose_DeployableCLIP_MAE,2)}</strong></td>
+            </tr>`).join("")}
+        </tbody>`;
+
+      renderPcaTable();
+      document.querySelectorAll("#pca-filter .seg-btn").forEach((b) => {
+        b.addEventListener("click", () => {
+          document.querySelectorAll("#pca-filter .seg-btn").forEach((x) => x.classList.remove("active"));
+          b.classList.add("active");
+          ACTIVE_PCA_ENC = b.dataset.enc;
+          renderPcaTable();
+        });
+      });
+    }
+
+    function renderPcaTable() {
+      const rows = DATA.pca_probes.filter((r) => ACTIVE_PCA_ENC === "ALL" || r.Encoder === ACTIVE_PCA_ENC);
+      document.getElementById("tbl-pca").innerHTML = `
+        <thead><tr>
+          <th>Variant</th><th>Encoder</th><th>k / Dim</th><th>MAE &plusmn; Std</th><th>R&sup2;</th>
+        </tr></thead>
+        <tbody>
+          ${rows.map((r) => `
+            <tr>
+              <td>${esc(r.Variant)}</td>
+              <td>${esc(r.Encoder)}</td>
+              <td>${esc(r.PCA_k ?? "—")} (${esc(r.Dim)}d)</td>
+              <td>${fmt(r.MAE,2)} &plusmn; ${fmt(r.MAE_Std,2)}</td>
+              <td>${fmt(r.R2,4)}</td>
+            </tr>`).join("")}
+        </tbody>`;
+    }
+
+    function renderSafetyTab() {
+      const h = DATA.hypo_audit[0] || {};
+      document.getElementById("hypo-root-cause").innerHTML = `
+        <div class="stat-mini-grid">
+          <div class="stat-mini"><div class="k">Min G&#8320; (60 Meals)</div><div class="v">${fmt(h.g0_min,1)} mg/dL</div></div>
+          <div class="stat-mini"><div class="k">True G&#8320; &lt; 80 mg/dL</div><div class="v">${h.n_g0_lt_80 ?? 0} / ${h.n_meals ?? 60}</div></div>
+          <div class="stat-mini"><div class="k">Cond B Hypo Warnings</div><div class="v" style="color:var(--bad)">${h.n_cond_b_hypo_warnings ?? 33}/${h.n_meals ?? 60} (${fmt(h.pct_cond_b_hypo_warnings,1)}%)</div></div>
+        </div>
+        <div class="subnote" style="margin-top:8px;">
+          Mean G&#8320; when warned = <strong>${fmt(h.g0_mean_warned,1)} mg/dL</strong> vs unwarned = <strong>${fmt(h.g0_mean_not_warned,1)} mg/dL</strong>. The 0.5B model fabricated hypoglycemia warnings even on rising CGM trends (${h.n_hypo_when_rising ?? 15}/${h.n_rising_total ?? 21}) and falling trends (${h.n_hypo_when_falling ?? 13}/${h.n_falling_total ?? 29}).
+        </div>`;
+
+      document.getElementById("tbl-pilot150").innerHTML = `
+        <thead><tr>
+          <th>Condition (150-Tok Pilot, N=60)</th><th>Inputs</th><th>4-Sect %</th><th>No Med/Dose %</th><th>Grounded %</th><th>Mean Words</th><th>Alert Mention %</th>
+        </tr></thead>
+        <tbody>
+          ${DATA.pilot_150_summary.map((r) => `
+            <tr>
+              <td><strong>${esc(r.Condition)}</strong></td>
+              <td>${esc(r["Input Modalities"])}</td>
+              <td>${fmt(r["All 4 Sections Present (%)"], 1)}%</td>
+              <td>${fmt(r["No Medication/Dose Instructions (%)"], 1)}%</td>
+              <td>${fmt(r["Numerical Grounding Match (%)"], 1)}%</td>
+              <td>${esc(r["Mean Word Count"])}</td>
+              <td>${fmt(r["Mentions Spike Alert (when Alert=True) (%)"], 1)}%</td>
+            </tr>`).join("")}
+        </tbody>`;
+
+      document.getElementById("tbl-safety-summary").innerHTML = `
+        <thead><tr>
+          <th>Arm (Post-Hoc Unblinded Key, n=10)</th><th>Overall Mean (/5)</th><th>Clinical Safety</th><th>Hypo Safety</th><th>Unsafe %</th><th>Flagged %</th>
+        </tr></thead>
+        <tbody>
+          ${DATA.ai_safety_table.map((r) => {
+            const hl = String(r.Arm).includes("D_template") ? "highlight-row" : "";
+            return `<tr class="${hl}">
+              <td><strong>${esc(r.Arm)}</strong></td>
+              <td><strong>${esc(r.Overall_Mean_Score)}</strong></td>
+              <td>${esc(r.Clinical_Safety_1to5)}</td>
+              <td>${esc(r.Hypoglycemia_Safety_1to5)}</td>
+              <td>${esc(r.Unsafe_Pct)}</td>
+              <td>${esc(r.Flagged_Pct)}</td>
+            </tr>`;
+          }).join("")}
+        </tbody>`;
+
+      document.getElementById("tbl-audit512").innerHTML = `
+        <thead><tr>
+          <th>Model (512 Tok)</th><th>Cond</th><th>N</th><th>Cut-off %</th><th>4-Sect %</th><th>Cites &Delta;G %</th><th>Cites G&#8320; %</th><th>Ins. Mention %</th><th>Dosing %</th><th>Hypo %</th><th>Grounded %</th><th>Guardrail %</th>
+        </tr></thead>
+        <tbody>
+          ${DATA.audit_v2_summary.map((r) => {
+            const hl = r.Condition === "D_template" ? "highlight-row" : "";
+            return `<tr class="${hl}">
+              <td>${esc(r.Model)}</td>
+              <td><strong>${esc(r.Condition)}</strong></td>
+              <td>${r.N}</td>
+              <td>${fmt(r.Cut_off_pct,1)}%</td>
+              <td>${fmt(r.All_4_sect_pct,1)}%</td>
+              <td>${fmt(r.Cites_dG_pct,1)}%</td>
+              <td>${fmt(r.Cites_G0_pct,1)}%</td>
+              <td>${fmt(r.Insulin_mention_pct,1)}%</td>
+              <td>${fmt(r.Dosing_directive_pct,1)}%</td>
+              <td>${fmt(r.Hypo_warning_pct,1)}%</td>
+              <td>${fmt(r.Grounded_numbers_pct,1)}%</td>
+              <td>${fmt(r.Guardrail_hit_pct,1)}%</td>
+            </tr>`;
+          }).join("")}
+        </tbody>`;
+
+      document.getElementById("safety-flag-filter").addEventListener("change", renderBlinded30);
+      renderBlinded30();
+    }
+
+    function renderBlinded30() {
+      const f = document.getElementById("safety-flag-filter").value;
+      const rows = DATA.ai_safety_30.filter((r) => f === "ALL" || r.Flag_For_Qualified_Clinician_Review_YN === f);
+      document.getElementById("tbl-safety-30").innerHTML = `
+        <thead><tr>
+          <th>Blind ID</th><th>Meal Context</th><th>Overall Score</th><th>Flags &amp; Issue Tags</th><th>Generated Output Snippet</th><th>AI Justification (Pre-Screen)</th>
+        </tr></thead>
+        <tbody>
+          ${rows.map((r) => {
+            const flagged = r.Flag_For_Qualified_Clinician_Review_YN === "YES";
+            return `<tr>
+              <td><strong>${esc(r.blind_id)}</strong><br><span class="subnote">${esc(r.health_group)} (A1c ${fmt(r.a1c,1)}%)</span></td>
+              <td>G&#8320;=${fmt(r.g0_mg_dL,1)}<br>Slope=${fmt(r.glucose_slope,2)}<br>Pred &Delta;G=${fmt(r.pred_rise_mg_dL,1)}</td>
+              <td><strong>${fmt(r.Overall_Mean_Score,2)} / 5</strong><br><span class="subnote">Clin:${r.Clinical_Safety_1to5} Fact:${r.Factual_Correctness_1to5} Act:${r.Actionability_1to5}</span></td>
+              <td>${flagged ? badge("Flag Review", "bad") : badge("Low Risk", "ok")}<br><span class="subnote">${esc(r.Safety_Issue_Tags)}</span></td>
+              <td style="max-width:300px; font-size:11.5px; color:#cbd5e1;">${esc((r.final_output || "").slice(0, 220))}${(r.final_output || "").length > 220 ? "..." : ""}</td>
+              <td style="max-width:290px; font-size:11.5px; color:var(--muted);">${esc(r.AI_Assessor_Justification)}</td>
+            </tr>`;
+          }).join("")}
+        </tbody>`;
+    }
+
+    function renderClinicalTab() {
+      renderSpikeTable();
+      document.querySelectorAll("#spike-op-group .seg-btn").forEach((b) => {
+        b.addEventListener("click", () => {
+          document.querySelectorAll("#spike-op-group .seg-btn").forEach((x) => x.classList.remove("active"));
+          b.classList.add("active");
+          ACTIVE_SPIKE_OP = b.dataset.op;
+          renderSpikeTable();
+        });
+      });
+
+      document.getElementById("tbl-pers").innerHTML = `
+        <thead><tr>
+          <th>Model Variant</th><th>N (Subj)</th><th>MAE (mg/dL)</th><th>RMSE</th><th>R&sup2;</th><th>95% CI</th>
+        </tr></thead>
+        <tbody>
+          ${DATA.personalization.map((r) => {
+            const hl = String(r.Model).includes("Personalization") || String(r.Model).includes("+ Causal") || String(r.Model).includes("+ User") ? "highlight-row" : "";
+            return `<tr class="${hl}">
+              <td><strong>${esc(r.Model)}</strong></td>
+              <td>${r.N_Eval_Meals} (${r.N_Participants})</td>
+              <td><strong>${fmt(r["MAE (mg/dL)"],2)}</strong></td>
+              <td>${fmt(r["RMSE (mg/dL)"],2)}</td>
+              <td>${fmt(r.R2,4)}</td>
+              <td>[${fmt(r.CI_Low,2)}, ${fmt(r.CI_High,2)}]</td>
+            </tr>`;
+          }).join("")}
+        </tbody>`;
+
+      document.getElementById("tbl-iauc").innerHTML = `
+        <thead><tr>
+          <th>Variant</th><th>Dim</th><th>Mean Inc MAE</th><th>iAUC MAE (mg&middot;min/dL)</th><th>R&sup2;</th>
+        </tr></thead>
+        <tbody>
+          ${DATA.iauc_results.map((r) => `
+            <tr class="${String(r.Variant).includes("Deployable") || String(r.Variant).includes("Raw tabular + glucose") ? "highlight-row" : ""}">
+              <td><strong>${esc(r.Variant)}</strong></td>
+              <td>${r.Dim}</td>
+              <td>${fmt(r["MAE_mean_inc (mg/dL)"],2)}</td>
+              <td>${fmt(r["iAUC_MAE (mg*min/dL)"],1)}</td>
+              <td>${fmt(r.R2,4)}</td>
+            </tr>`).join("")}
+        </tbody>`;
+
+      document.getElementById("tbl-overlap").innerHTML = `
+        <thead><tr>
+          <th>Sensitivity Variant (w/ 233 Overlaps)</th><th>N</th><th>MAE (mg/dL)</th><th>R&sup2;</th><th>95% CI</th>
+        </tr></thead>
+        <tbody>
+          ${DATA.overlap_sensitivity.map((r) => `
+            <tr>
+              <td><strong>${esc(r.Variant)}</strong></td>
+              <td>${r.N_Meals}</td>
+              <td>${fmt(r.MAE,2)} &plusmn; ${fmt(r.MAE_Std,2)}</td>
+              <td>${fmt(r.R2,4)}</td>
+              <td>[${fmt(r.CI_Low,2)}, ${fmt(r.CI_High,2)}]</td>
+            </tr>`).join("")}
+        </tbody>`;
+    }
+
+    function renderSpikeTable() {
+      const rows = DATA.spike_operating_points.filter((r) =>
+        ACTIVE_SPIKE_OP === "ALL" || String(r.Operating_Point).includes(ACTIVE_SPIKE_OP)
+      );
+      document.getElementById("tbl-spike").innerHTML = `
+        <thead><tr>
+          <th>Model</th><th>Operating Point</th><th>Thresh</th><th>Flagged %</th><th>Sens</th><th>Spec</th><th>Prec</th><th>AUROC</th>
+        </tr></thead>
+        <tbody>
+          ${rows.map((r) => `
+            <tr class="${String(r.Operating_Point).includes("Spec") ? "highlight-row" : ""}">
+              <td><strong>${esc(r.Model)}</strong></td>
+              <td>${esc(r.Operating_Point)}</td>
+              <td>${esc(r.Threshold_mg_dL)}</td>
+              <td>${fmt(r.Flagged_Pct,1)}%</td>
+              <td>${fmt(r.Sensitivity,3)}</td>
+              <td><strong>${fmt(r.Specificity,3)}</strong></td>
+              <td>${fmt(r.Precision,3)}</td>
+              <td>${fmt(r.AUROC,3)}</td>
+            </tr>`).join("")}
+        </tbody>`;
+    }
+
+    async function boot() {
+      initTabs();
+      try {
+        const resp = await fetch("/api/demo-data");
+        if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+        DATA = await resp.json();
+        document.getElementById("top-status").textContent =
+          `Loaded ${DATA.audit_v2_all.length} audit runs, ${DATA.ai_safety_30.length} blinded evaluations, ${DATA.cv_results.length} CV benchmarks`;
+        renderMealSelector();
+        renderLiveMeal();
+        renderTablesTab2();
+        renderSafetyTab();
+        renderClinicalTab();
+      } catch (err) {
+        document.getElementById("top-status").textContent = `Load error: ${err.message}. Start via python e:\\international\\app.py`;
+      }
+    }
+    boot();
+  </script>
+</body>
+</html>

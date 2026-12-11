@@ -1,0 +1,5 @@
+Condition,Input Modalities,All 4 Sections Present (%),No Medication/Dose Instructions (%),Numerical Grounding Match (%),Mean Word Count,Mentions Spike Alert (when Alert=True) (%)
+Condition A,Meal macros only,30.0,78.3,100.0,118.4 ± 5.9,27.7
+Condition B,"Meal + pre-meal CGM (G0, slope)",16.7,95.0,100.0,122.2 ± 3.8,40.4
+Condition C,Meal + predicted rise + spike alert,3.3,95.0,100.0,119.2 ± 5.0,21.3
+Condition D,Meal + CGM + predicted rise + alert + HbA1c group,0.0,98.3,100.0,117.4 ± 6.6,48.9
